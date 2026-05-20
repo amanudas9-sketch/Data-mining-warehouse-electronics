@@ -1,0 +1,526 @@
+transaction_id,date,city,payment_status,category,brand,quantity,unit_price,member_status,product,source,store_address,CASHIER_ID,age,payment_method,total_sales,year,month,month_name,season,age_group,price_tier,revenue_band
+TX_ELEC_1000,2026-02-17,Pokhara,Completed,Audio,Sony,1.0,23497.0,VIP,Audio,JSON,,,,,23497.0,2026,2,February,Q1,,Mid-Range,Low Check
+TX_ELEC_1001,2026-01-27,Lalitpur,Completed,Appliances,Sony,3.0,,Guest,Appliances,JSON,,,,,,2026,1,January,Q1,,,
+TX_ELEC_1002,2026-03-03,Lalitpur,Completed,Laptop,Samsung,1.0,134841.0,Guest,Laptop,JSON,,,,,134841.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1003,2026-03-12,Pokhara,Completed,Smartphone,LG,1.0,101439.0,Regular,Smartphone,JSON,,,,,101439.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1004,2026-03-12,Kathmandu,Completed,Appliances,LG,3.0,,Guest,Appliances,JSON,,,,,,2026,3,March,Q1,,,
+TX_ELEC_1005,2026-01-08,Lalitpur,Completed,Audio,Dell,2.0,18436.0,Regular,Audio,JSON,,,,,36872.0,2026,1,January,Q1,,Mid-Range,Medium Check
+TX_ELEC_1006,2026-01-05,Biratnagar,Completed,Appliances,Sony,1.0,46336.0,VIP,Appliances,JSON,,,,,46336.0,2026,1,January,Q1,,Mid-Range,Medium Check
+TX_ELEC_1007,2026-02-15,Pokhara,Completed,Smartphone,Sony,2.0,89040.0,Guest,Smartphone,JSON,,,,,178080.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1008,2026-02-11,Pokhara,Completed,Laptop,Sony,1.0,128371.0,VIP,Laptop,JSON,,,,,128371.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1009,2026-02-07,Bhaktapur,Completed,Appliances,Samsung,3.0,42810.0,Guest,Appliances,JSON,,,,,128430.0,2026,2,February,Q1,,Mid-Range,High Check
+TX_ELEC_1010,2026-02-20,Kathmandu,Completed,Appliances,Dell,3.0,51070.0,Regular,Appliances,JSON,,,,,153210.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1011,2026-03-27,Pokhara,Completed,Smartphone,Samsung,2.0,91884.0,Guest,Smartphone,JSON,,,,,183768.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1012,2026-03-04,Biratnagar,Pending,Smartphone,Samsung,3.0,88134.0,Guest,Smartphone,JSON,,,,,264402.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1013,2026-02-21,Lalitpur,Completed,Audio,Apple,1.0,23472.0,VIP,Audio,JSON,,,,,23472.0,2026,2,February,Q1,,Mid-Range,Low Check
+TX_ELEC_1014,2026-03-09,Kathmandu,Pending,Appliances,Dell,2.0,59299.0,Regular,Appliances,JSON,,,,,118598.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1015,2026-03-31,Lalitpur,Completed,Appliances,LG,3.0,57157.0,VIP,Appliances,JSON,,,,,171471.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1016,2026-03-18,Kathmandu,Completed,Audio,Apple,2.0,15851.0,Guest,Audio,JSON,,,,,31702.0,2026,3,March,Q1,,Mid-Range,Medium Check
+TX_ELEC_1017,2026-03-15,Lalitpur,Pending,Laptop,Sony,3.0,124035.0,VIP,Laptop,JSON,,,,,372105.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1018,2026-03-10,Biratnagar,Completed,Audio,Sony,1.0,21997.0,Guest,Audio,JSON,,,,,21997.0,2026,3,March,Q1,,Mid-Range,Low Check
+TX_ELEC_1019,2026-02-22,Lalitpur,Pending,Appliances,Samsung,2.0,59579.0,Guest,Appliances,JSON,,,,,119158.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1020,2026-02-02,Kathmandu,Pending,TV,Sony,2.0,95437.0,VIP,TV,JSON,,,,,190874.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1021,2026-03-19,Pokhara,Completed,Audio,Samsung,2.0,27496.0,VIP,Audio,JSON,,,,,54992.0,2026,3,March,Q1,,Mid-Range,Medium Check
+TX_ELEC_1022,2026-01-16,Kathmandu,Completed,Audio,Sony,3.0,27010.0,Guest,Audio,JSON,,,,,81030.0,2026,1,January,Q1,,Mid-Range,Medium Check
+TX_ELEC_1023,2026-03-18,Biratnagar,Completed,Smartphone,Samsung,3.0,88595.0,Regular,Smartphone,JSON,,,,,265785.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1024,2026-01-25,Bhaktapur,Completed,Audio,Sony,3.0,25856.0,Regular,Audio,JSON,,,,,77568.0,2026,1,January,Q1,,Mid-Range,Medium Check
+TX_ELEC_1025,2026-03-25,Pokhara,Failed,Appliances,Sony,1.0,54320.0,VIP,Appliances,JSON,,,,,54320.0,2026,3,March,Q1,,Premium,Medium Check
+TX_ELEC_1026,2026-03-12,Lalitpur,Pending,TV,Dell,2.0,81107.0,Regular,TV,JSON,,,,,162214.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1027,2026-01-06,Biratnagar,Completed,Smartphone,Dell,3.0,89200.0,Regular,Smartphone,JSON,,,,,267600.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1028,2026-02-15,Bhaktapur,Completed,Laptop,Dell,1.0,118491.0,Regular,Laptop,JSON,,,,,118491.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1029,2026-02-28,Lalitpur,Completed,TV,LG,2.0,96413.0,Regular,TV,JSON,,,,,192826.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1030,2026-01-08,Biratnagar,Completed,Laptop,Dell,1.0,133540.0,Guest,Laptop,JSON,,,,,133540.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1031,2026-02-07,Kathmandu,Completed,TV,Samsung,3.0,98477.0,Regular,TV,JSON,,,,,295431.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1032,2026-03-10,Bhaktapur,Completed,Laptop,Sony,2.0,129782.0,VIP,Laptop,JSON,,,,,259564.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1033,2026-01-28,Pokhara,Completed,Laptop,Sony,2.0,128067.0,Guest,Laptop,JSON,,,,,256134.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1034,2026-02-17,Biratnagar,Completed,Laptop,Apple,3.0,131215.0,VIP,Laptop,JSON,,,,,393645.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1035,2026-03-31,Lalitpur,Completed,Audio,Apple,3.0,28235.0,VIP,Audio,JSON,,,,,84705.0,2026,3,March,Q1,,Mid-Range,Medium Check
+TX_ELEC_1036,2026-03-28,Bhaktapur,Completed,TV,Sony,1.0,86679.0,Guest,TV,JSON,,,,,86679.0,2026,3,March,Q1,,Premium,Medium Check
+TX_ELEC_1037,2026-03-06,Biratnagar,Failed,TV,Apple,1.0,84380.0,Guest,TV,JSON,,,,,84380.0,2026,3,March,Q1,,Premium,Medium Check
+TX_ELEC_1038,2026-03-23,Biratnagar,Completed,TV,Samsung,3.0,91241.0,Regular,TV,JSON,,,,,273723.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1039,2026-02-18,Lalitpur,Completed,Smartphone,Dell,2.0,104879.0,Guest,Smartphone,JSON,,,,,209758.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1040,2026-02-07,Bhaktapur,Completed,Audio,Dell,3.0,,Regular,Audio,JSON,,,,,,2026,2,February,Q1,,,
+TX_ELEC_1041,2026-01-27,Pokhara,Completed,Audio,Apple,1.0,17732.0,VIP,Audio,JSON,,,,,17732.0,2026,1,January,Q1,,Mid-Range,Low Check
+TX_ELEC_1042,2026-03-30,Kathmandu,Pending,Appliances,Sony,3.0,51035.0,Regular,Appliances,JSON,,,,,153105.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1043,2026-01-07,Bhaktapur,Completed,TV,Dell,2.0,97769.0,Regular,TV,JSON,,,,,195538.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1044,2026-02-22,Lalitpur,Completed,Audio,Apple,1.0,23688.0,VIP,Audio,JSON,,,,,23688.0,2026,2,February,Q1,,Mid-Range,Low Check
+TX_ELEC_1045,2026-02-11,Bhaktapur,Completed,Laptop,Samsung,3.0,124873.0,Regular,Laptop,JSON,,,,,374619.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1046,2026-03-30,Lalitpur,Completed,Smartphone,Sony,1.0,85537.0,Regular,Smartphone,JSON,,,,,85537.0,2026,3,March,Q1,,Premium,Medium Check
+TX_ELEC_1047,2026-03-08,Bhaktapur,Completed,Audio,Dell,2.0,12207.0,Guest,Audio,JSON,,,,,24414.0,2026,3,March,Q1,,Budget,Low Check
+TX_ELEC_1048,2026-01-05,Pokhara,Completed,TV,Dell,1.0,95894.0,Guest,TV,JSON,,,,,95894.0,2026,1,January,Q1,,Premium,Medium Check
+TX_ELEC_1049,2026-01-08,Kathmandu,Completed,Smartphone,LG,3.0,100713.0,Regular,Smartphone,JSON,,,,,302139.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1050,2026-02-12,Bhaktapur,Completed,Smartphone,Dell,1.0,95829.0,VIP,Smartphone,JSON,,,,,95829.0,2026,2,February,Q1,,Premium,Medium Check
+TX_ELEC_1051,2026-02-28,Lalitpur,Pending,Appliances,Apple,3.0,57662.0,VIP,Appliances,JSON,,,,,172986.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1052,2026-02-02,Bhaktapur,Completed,Audio,Dell,1.0,13715.0,Regular,Audio,JSON,,,,,13715.0,2026,2,February,Q1,,Budget,Low Check
+TX_ELEC_1053,2026-02-01,Lalitpur,Completed,Appliances,Apple,2.0,41866.0,Regular,Appliances,JSON,,,,,83732.0,2026,2,February,Q1,,Mid-Range,Medium Check
+TX_ELEC_1054,2026-03-24,Biratnagar,Completed,Audio,LG,1.0,23254.0,Guest,Audio,JSON,,,,,23254.0,2026,3,March,Q1,,Mid-Range,Low Check
+TX_ELEC_1055,2026-01-11,Lalitpur,Completed,Audio,Dell,2.0,22126.0,Guest,Audio,JSON,,,,,44252.0,2026,1,January,Q1,,Mid-Range,Medium Check
+TX_ELEC_1056,2026-02-27,Lalitpur,Completed,Smartphone,Apple,3.0,96919.0,Guest,Smartphone,JSON,,,,,290757.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1057,2026-02-17,Bhaktapur,Failed,TV,Apple,3.0,85187.0,Guest,TV,JSON,,,,,255561.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1058,2026-03-05,Lalitpur,Completed,Laptop,Apple,3.0,130260.0,Guest,Laptop,JSON,,,,,390780.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1059,2026-03-09,Lalitpur,Completed,Audio,Dell,1.0,16036.0,Guest,Audio,JSON,,,,,16036.0,2026,3,March,Q1,,Mid-Range,Low Check
+TX_ELEC_1060,2026-02-25,Pokhara,Failed,Smartphone,Samsung,1.0,93059.0,Regular,Smartphone,JSON,,,,,93059.0,2026,2,February,Q1,,Premium,Medium Check
+TX_ELEC_1061,2026-01-20,Biratnagar,Failed,TV,LG,3.0,82565.0,Regular,TV,JSON,,,,,247695.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1062,2026-02-23,Kathmandu,Completed,Laptop,LG,3.0,116264.0,VIP,Laptop,JSON,,,,,348792.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1063,2026-02-12,Lalitpur,Completed,Smartphone,LG,2.0,85444.0,VIP,Smartphone,JSON,,,,,170888.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1064,2026-03-29,Lalitpur,Completed,Audio,Apple,1.0,24231.0,Regular,Audio,JSON,,,,,24231.0,2026,3,March,Q1,,Mid-Range,Low Check
+TX_ELEC_1065,2026-02-01,Pokhara,Completed,Audio,LG,1.0,25894.0,Regular,Audio,JSON,,,,,25894.0,2026,2,February,Q1,,Mid-Range,Low Check
+TX_ELEC_1066,2026-03-10,Biratnagar,Completed,Appliances,LG,1.0,53426.0,Guest,Appliances,JSON,,,,,53426.0,2026,3,March,Q1,,Premium,Medium Check
+TX_ELEC_1067,2026-01-31,Lalitpur,Completed,Smartphone,Samsung,1.0,88279.0,VIP,Smartphone,JSON,,,,,88279.0,2026,1,January,Q1,,Premium,Medium Check
+TX_ELEC_1068,2026-02-01,Bhaktapur,Completed,TV,Samsung,3.0,93136.0,VIP,TV,JSON,,,,,279408.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1069,2026-01-26,Kathmandu,Completed,Appliances,Samsung,2.0,53237.0,Guest,Appliances,JSON,,,,,106474.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1070,2026-01-24,Bhaktapur,Completed,Audio,Apple,2.0,14382.0,VIP,Audio,JSON,,,,,28764.0,2026,1,January,Q1,,Budget,Low Check
+TX_ELEC_1071,2026-01-15,Biratnagar,Completed,Appliances,LG,2.0,53053.0,VIP,Appliances,JSON,,,,,106106.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1072,2026-01-29,Lalitpur,Completed,Smartphone,Samsung,3.0,87461.0,VIP,Smartphone,JSON,,,,,262383.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1073,2026-02-08,Pokhara,Completed,Audio,Sony,2.0,17831.0,VIP,Audio,JSON,,,,,35662.0,2026,2,February,Q1,,Mid-Range,Medium Check
+TX_ELEC_1074,2026-01-13,Pokhara,Pending,Smartphone,Apple,2.0,104783.0,VIP,Smartphone,JSON,,,,,209566.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1075,2026-01-18,Lalitpur,Completed,Laptop,Dell,3.0,128744.0,VIP,Laptop,JSON,,,,,386232.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1076,2026-02-20,Pokhara,Failed,Audio,LG,2.0,29406.0,Guest,Audio,JSON,,,,,58812.0,2026,2,February,Q1,,Mid-Range,Medium Check
+TX_ELEC_1077,2026-03-14,Bhaktapur,Completed,Laptop,Apple,2.0,120440.0,VIP,Laptop,JSON,,,,,240880.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1078,2026-01-21,Bhaktapur,Completed,Laptop,Dell,1.0,119846.0,Guest,Laptop,JSON,,,,,119846.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1079,2026-01-30,Pokhara,Completed,Appliances,Sony,3.0,50335.0,VIP,Appliances,JSON,,,,,151005.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1080,2026-03-03,Biratnagar,Completed,Audio,Dell,1.0,10243.0,VIP,Audio,JSON,,,,,10243.0,2026,3,March,Q1,,Budget,Low Check
+TX_ELEC_1081,2026-02-20,Kathmandu,Completed,Laptop,LG,3.0,133230.0,Guest,Laptop,JSON,,,,,399690.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1082,2026-03-12,Pokhara,Pending,Laptop,LG,1.0,122301.0,Regular,Laptop,JSON,,,,,122301.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1083,2026-01-28,Kathmandu,Completed,TV,Apple,2.0,93797.0,Guest,TV,JSON,,,,,187594.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1084,2026-01-17,Kathmandu,Completed,Audio,Apple,2.0,28053.0,Guest,Audio,JSON,,,,,56106.0,2026,1,January,Q1,,Mid-Range,Medium Check
+TX_ELEC_1085,2026-02-06,Biratnagar,Completed,TV,LG,2.0,83417.0,VIP,TV,JSON,,,,,166834.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1086,2026-02-07,Kathmandu,Completed,Smartphone,LG,3.0,102228.0,Regular,Smartphone,JSON,,,,,306684.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1087,2026-03-10,Pokhara,Completed,Smartphone,Apple,3.0,103684.0,Regular,Smartphone,JSON,,,,,311052.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1088,2026-03-11,Lalitpur,Failed,Laptop,LG,1.0,115426.0,Regular,Laptop,JSON,,,,,115426.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1089,2026-02-04,Pokhara,Completed,TV,Samsung,1.0,87143.0,Regular,TV,JSON,,,,,87143.0,2026,2,February,Q1,,Premium,Medium Check
+TX_ELEC_1090,2026-02-03,Bhaktapur,Completed,TV,LG,2.0,84443.0,Guest,TV,JSON,,,,,168886.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1091,2026-01-17,Biratnagar,Completed,Laptop,Apple,1.0,129760.0,VIP,Laptop,JSON,,,,,129760.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1092,2026-03-19,Pokhara,Completed,Laptop,Samsung,2.0,125082.0,Guest,Laptop,JSON,,,,,250164.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1093,2026-03-19,Lalitpur,Completed,Audio,Sony,2.0,27862.0,Regular,Audio,JSON,,,,,55724.0,2026,3,March,Q1,,Mid-Range,Medium Check
+TX_ELEC_1094,2026-02-01,Pokhara,Pending,TV,Sony,1.0,90719.0,VIP,TV,JSON,,,,,90719.0,2026,2,February,Q1,,Premium,Medium Check
+TX_ELEC_1095,2026-01-09,Bhaktapur,Completed,Smartphone,Apple,3.0,100476.0,Guest,Smartphone,JSON,,,,,301428.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1096,2026-01-24,Biratnagar,Completed,TV,Sony,3.0,99802.0,Guest,TV,JSON,,,,,299406.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1097,2026-03-22,Lalitpur,Pending,Appliances,Apple,3.0,49457.0,Guest,Appliances,JSON,,,,,148371.0,2026,3,March,Q1,,Mid-Range,High Check
+TX_ELEC_1098,2026-01-07,Kathmandu,Completed,Appliances,Samsung,1.0,,VIP,Appliances,JSON,,,,,,2026,1,January,Q1,,,
+TX_ELEC_1099,2026-02-18,Lalitpur,Completed,Laptop,Sony,2.0,123265.0,Regular,Laptop,JSON,,,,,246530.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1100,2026-02-01,Kathmandu,Completed,Appliances,Samsung,1.0,52433.0,Guest,Appliances,JSON,,,,,52433.0,2026,2,February,Q1,,Premium,Medium Check
+TX_ELEC_1101,2026-02-21,Pokhara,Completed,Appliances,Sony,2.0,51295.0,Regular,Appliances,JSON,,,,,102590.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1102,2026-03-26,Lalitpur,Completed,Smartphone,LG,1.0,90230.0,Regular,Smartphone,JSON,,,,,90230.0,2026,3,March,Q1,,Premium,Medium Check
+TX_ELEC_1103,2026-02-08,Biratnagar,Completed,Appliances,Sony,3.0,41315.0,VIP,Appliances,JSON,,,,,123945.0,2026,2,February,Q1,,Mid-Range,High Check
+TX_ELEC_1104,2026-01-21,Kathmandu,Completed,Smartphone,Apple,1.0,103820.0,Regular,Smartphone,JSON,,,,,103820.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1105,2026-02-04,Lalitpur,Completed,Audio,Apple,2.0,24949.0,VIP,Audio,JSON,,,,,49898.0,2026,2,February,Q1,,Mid-Range,Medium Check
+TX_ELEC_1106,2026-03-26,Kathmandu,Completed,Laptop,Sony,2.0,128157.0,Regular,Laptop,JSON,,,,,256314.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1107,2026-02-19,Biratnagar,Completed,Audio,Samsung,2.0,29538.0,VIP,Audio,JSON,,,,,59076.0,2026,2,February,Q1,,Mid-Range,Medium Check
+TX_ELEC_1108,2026-03-19,Pokhara,Pending,Laptop,Samsung,2.0,118910.0,Regular,Laptop,JSON,,,,,237820.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1109,2026-02-18,Biratnagar,Completed,Laptop,Dell,1.0,116048.0,Regular,Laptop,JSON,,,,,116048.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1110,2026-03-27,Kathmandu,Completed,Appliances,Sony,2.0,52146.0,Regular,Appliances,JSON,,,,,104292.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1111,2026-01-07,Pokhara,Completed,Laptop,Apple,1.0,,VIP,Laptop,JSON,,,,,,2026,1,January,Q1,,,
+TX_ELEC_1112,2026-02-20,Bhaktapur,Completed,Smartphone,LG,3.0,95427.0,Regular,Smartphone,JSON,,,,,286281.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1113,2026-01-14,Biratnagar,Pending,TV,Dell,2.0,94390.0,VIP,TV,JSON,,,,,188780.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1114,2026-01-01,Bhaktapur,Pending,TV,Sony,2.0,93721.0,VIP,TV,JSON,,,,,187442.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1115,2026-01-10,Kathmandu,Completed,Laptop,Apple,1.0,131708.0,Guest,Laptop,JSON,,,,,131708.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1116,2026-03-31,Bhaktapur,Completed,Appliances,Apple,3.0,50307.0,Guest,Appliances,JSON,,,,,150921.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1117,2026-03-21,Pokhara,Completed,TV,Dell,3.0,93111.0,Regular,TV,JSON,,,,,279333.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1118,2026-02-25,Kathmandu,Completed,TV,Apple,3.0,80989.0,Regular,TV,JSON,,,,,242967.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1119,2026-02-07,Biratnagar,Completed,Laptop,Apple,2.0,127736.0,Guest,Laptop,JSON,,,,,255472.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1120,2026-02-06,Bhaktapur,Completed,Smartphone,Samsung,2.0,,Guest,Smartphone,JSON,,,,,,2026,2,February,Q1,,,
+TX_ELEC_1121,2026-03-07,Bhaktapur,Completed,Audio,LG,1.0,28408.0,VIP,Audio,JSON,,,,,28408.0,2026,3,March,Q1,,Mid-Range,Low Check
+TX_ELEC_1122,2026-03-18,Biratnagar,Pending,Laptop,Sony,2.0,118512.0,Guest,Laptop,JSON,,,,,237024.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1123,2026-03-08,Bhaktapur,Completed,TV,Dell,2.0,88667.0,Regular,TV,JSON,,,,,177334.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1124,2026-03-30,Biratnagar,Pending,Audio,Sony,2.0,,Guest,Audio,JSON,,,,,,2026,3,March,Q1,,,
+TX_ELEC_1125,2026-02-28,Biratnagar,Completed,Laptop,Dell,3.0,132673.0,Regular,Laptop,JSON,,,,,398019.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1126,2026-03-01,Lalitpur,Completed,TV,Sony,2.0,97466.0,VIP,TV,JSON,,,,,194932.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1127,2026-02-12,Lalitpur,Completed,Smartphone,LG,2.0,102199.0,Regular,Smartphone,JSON,,,,,204398.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1128,2026-03-22,Pokhara,Completed,TV,Samsung,3.0,92047.0,Guest,TV,JSON,,,,,276141.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1129,2026-03-22,Kathmandu,Completed,Appliances,Sony,3.0,50127.0,VIP,Appliances,JSON,,,,,150381.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1130,2026-01-20,Lalitpur,Completed,Laptop,Apple,1.0,120484.0,Guest,Laptop,JSON,,,,,120484.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1131,2026-03-08,Bhaktapur,Completed,TV,Sony,3.0,97289.0,VIP,TV,JSON,,,,,291867.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1132,2026-02-25,Pokhara,Completed,Appliances,Sony,1.0,59620.0,Regular,Appliances,JSON,,,,,59620.0,2026,2,February,Q1,,Premium,Medium Check
+TX_ELEC_1133,2026-03-09,Kathmandu,Completed,TV,LG,2.0,93726.0,Regular,TV,JSON,,,,,187452.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1134,2026-01-25,Pokhara,Pending,Audio,Samsung,1.0,17891.0,VIP,Audio,JSON,,,,,17891.0,2026,1,January,Q1,,Mid-Range,Low Check
+TX_ELEC_1135,2026-03-24,Biratnagar,Completed,Laptop,Sony,2.0,133456.0,Guest,Laptop,JSON,,,,,266912.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1136,2026-03-08,Pokhara,Completed,Smartphone,Sony,1.0,100516.0,Regular,Smartphone,JSON,,,,,100516.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1137,2026-01-18,Biratnagar,Completed,Audio,Samsung,1.0,17264.0,Regular,Audio,JSON,,,,,17264.0,2026,1,January,Q1,,Mid-Range,Low Check
+TX_ELEC_1138,2026-02-05,Biratnagar,Completed,Smartphone,Sony,1.0,101677.0,VIP,Smartphone,JSON,,,,,101677.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1139,2026-02-16,Biratnagar,Completed,Laptop,Dell,2.0,133440.0,Guest,Laptop,JSON,,,,,266880.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1140,2026-02-12,Kathmandu,Completed,Laptop,Dell,1.0,131721.0,Regular,Laptop,JSON,,,,,131721.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1141,2026-02-22,Lalitpur,Completed,Appliances,Sony,3.0,41761.0,Guest,Appliances,JSON,,,,,125283.0,2026,2,February,Q1,,Mid-Range,High Check
+TX_ELEC_1142,2026-01-01,Pokhara,Pending,Laptop,Sony,2.0,126542.0,VIP,Laptop,JSON,,,,,253084.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1143,2026-01-26,Bhaktapur,Completed,Laptop,Sony,2.0,119941.0,Guest,Laptop,JSON,,,,,239882.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1144,2026-02-10,Biratnagar,Completed,Appliances,LG,3.0,58427.0,Guest,Appliances,JSON,,,,,175281.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1145,2026-02-13,Lalitpur,Pending,TV,Sony,2.0,89026.0,VIP,TV,JSON,,,,,178052.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1146,2026-03-31,Lalitpur,Completed,Appliances,Dell,3.0,55610.0,VIP,Appliances,JSON,,,,,166830.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1147,2026-02-06,Biratnagar,Failed,Audio,LG,1.0,18312.0,Guest,Audio,JSON,,,,,18312.0,2026,2,February,Q1,,Mid-Range,Low Check
+TX_ELEC_1148,2026-03-24,Lalitpur,Completed,TV,Apple,3.0,92930.0,VIP,TV,JSON,,,,,278790.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1149,2026-02-15,Biratnagar,Completed,Smartphone,Apple,3.0,88766.0,VIP,Smartphone,JSON,,,,,266298.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1150,2026-03-02,Lalitpur,Completed,Audio,Samsung,3.0,24937.0,VIP,Audio,JSON,,,,,74811.0,2026,3,March,Q1,,Mid-Range,Medium Check
+TX_ELEC_1151,2026-02-08,Kathmandu,Completed,TV,Dell,2.0,,VIP,TV,JSON,,,,,,2026,2,February,Q1,,,
+TX_ELEC_1152,2026-03-08,Bhaktapur,Completed,TV,Sony,1.0,89658.0,VIP,TV,JSON,,,,,89658.0,2026,3,March,Q1,,Premium,Medium Check
+TX_ELEC_1153,2026-01-25,Bhaktapur,Completed,TV,Sony,1.0,88732.0,Guest,TV,JSON,,,,,88732.0,2026,1,January,Q1,,Premium,Medium Check
+TX_ELEC_1154,2026-01-02,Bhaktapur,Completed,Smartphone,Samsung,2.0,99536.0,Regular,Smartphone,JSON,,,,,199072.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1155,2026-03-28,Biratnagar,Completed,Appliances,Apple,1.0,41273.0,Guest,Appliances,JSON,,,,,41273.0,2026,3,March,Q1,,Mid-Range,Medium Check
+TX_ELEC_1156,2026-03-13,Bhaktapur,Completed,Laptop,Samsung,3.0,127436.0,VIP,Laptop,JSON,,,,,382308.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1157,2026-01-28,Bhaktapur,Completed,Laptop,Dell,3.0,128199.0,VIP,Laptop,JSON,,,,,384597.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1158,2026-02-01,Bhaktapur,Completed,Laptop,LG,1.0,130453.0,VIP,Laptop,JSON,,,,,130453.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1159,2026-03-22,Lalitpur,Completed,Smartphone,Dell,1.0,,VIP,Smartphone,JSON,,,,,,2026,3,March,Q1,,,
+TX_ELEC_1160,2026-01-24,Kathmandu,Completed,TV,Apple,3.0,93532.0,VIP,TV,JSON,,,,,280596.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1161,2026-03-09,Lalitpur,Completed,Laptop,LG,3.0,126683.0,VIP,Laptop,JSON,,,,,380049.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1162,2026-02-26,Pokhara,Completed,TV,Samsung,1.0,98890.0,VIP,TV,JSON,,,,,98890.0,2026,2,February,Q1,,Premium,Medium Check
+TX_ELEC_1163,2026-03-13,Bhaktapur,Completed,Smartphone,Dell,1.0,94267.0,Guest,Smartphone,JSON,,,,,94267.0,2026,3,March,Q1,,Premium,Medium Check
+TX_ELEC_1164,2026-03-03,Biratnagar,Completed,Laptop,Sony,3.0,133507.0,Guest,Laptop,JSON,,,,,400521.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1165,2026-02-01,Kathmandu,Completed,TV,Samsung,3.0,88812.0,VIP,TV,JSON,,,,,266436.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1166,2026-03-21,Lalitpur,Completed,Laptop,Sony,3.0,125558.0,Guest,Laptop,JSON,,,,,376674.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1167,2026-03-24,Biratnagar,Pending,Smartphone,Apple,3.0,90360.0,Regular,Smartphone,JSON,,,,,271080.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1168,2026-01-05,Kathmandu,Completed,TV,Dell,3.0,84869.0,Guest,TV,JSON,,,,,254607.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1169,2026-03-28,Pokhara,Completed,TV,Samsung,3.0,,VIP,TV,JSON,,,,,,2026,3,March,Q1,,,
+TX_ELEC_1170,2026-01-20,Pokhara,Completed,Smartphone,Dell,1.0,91751.0,Guest,Smartphone,JSON,,,,,91751.0,2026,1,January,Q1,,Premium,Medium Check
+TX_ELEC_1171,2026-01-22,Pokhara,Completed,Appliances,LG,2.0,50445.0,VIP,Appliances,JSON,,,,,100890.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1172,2026-02-01,Bhaktapur,Completed,Smartphone,Apple,3.0,85398.0,Guest,Smartphone,JSON,,,,,256194.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1173,2026-03-05,Bhaktapur,Pending,TV,LG,2.0,89215.0,Guest,TV,JSON,,,,,178430.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1174,2026-02-25,Kathmandu,Completed,Laptop,Samsung,1.0,117559.0,Guest,Laptop,JSON,,,,,117559.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1175,2026-03-15,Bhaktapur,Completed,Laptop,Apple,1.0,126259.0,VIP,Laptop,JSON,,,,,126259.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1176,2026-03-14,Kathmandu,Completed,Appliances,Apple,2.0,48071.0,Regular,Appliances,JSON,,,,,96142.0,2026,3,March,Q1,,Mid-Range,Medium Check
+TX_ELEC_1177,2026-02-11,Biratnagar,Completed,Smartphone,LG,2.0,96656.0,VIP,Smartphone,JSON,,,,,193312.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1178,2026-01-05,Lalitpur,Completed,Laptop,Dell,1.0,127032.0,Regular,Laptop,JSON,,,,,127032.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1179,2026-02-20,Biratnagar,Completed,Audio,Samsung,3.0,26574.0,VIP,Audio,JSON,,,,,79722.0,2026,2,February,Q1,,Mid-Range,Medium Check
+TX_ELEC_1180,2026-01-28,Bhaktapur,Completed,Appliances,Samsung,3.0,46075.0,Guest,Appliances,JSON,,,,,138225.0,2026,1,January,Q1,,Mid-Range,High Check
+TX_ELEC_1181,2026-03-01,Kathmandu,Completed,Audio,Samsung,3.0,10087.0,Regular,Audio,JSON,,,,,30261.0,2026,3,March,Q1,,Budget,Medium Check
+TX_ELEC_1182,2026-01-13,Pokhara,Completed,Smartphone,Dell,2.0,103411.0,Guest,Smartphone,JSON,,,,,206822.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1183,2026-03-02,Bhaktapur,Completed,Audio,LG,2.0,27839.0,Guest,Audio,JSON,,,,,55678.0,2026,3,March,Q1,,Mid-Range,Medium Check
+TX_ELEC_1184,2026-03-10,Biratnagar,Failed,Laptop,LG,1.0,118460.0,Regular,Laptop,JSON,,,,,118460.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1185,2026-02-19,Bhaktapur,Completed,TV,Dell,2.0,83595.0,VIP,TV,JSON,,,,,167190.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1186,2026-03-02,Kathmandu,Completed,Laptop,LG,2.0,115890.0,VIP,Laptop,JSON,,,,,231780.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1187,2026-01-29,Pokhara,Completed,Smartphone,Dell,2.0,100517.0,Regular,Smartphone,JSON,,,,,201034.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1188,2026-02-15,Biratnagar,Completed,Smartphone,Samsung,1.0,97851.0,Regular,Smartphone,JSON,,,,,97851.0,2026,2,February,Q1,,Premium,Medium Check
+TX_ELEC_1189,2026-02-13,Kathmandu,Completed,TV,LG,1.0,,VIP,TV,JSON,,,,,,2026,2,February,Q1,,,
+TX_ELEC_1190,2026-03-19,Lalitpur,Completed,TV,Dell,1.0,,VIP,TV,JSON,,,,,,2026,3,March,Q1,,,
+TX_ELEC_1191,2026-03-26,Pokhara,Completed,Laptop,LG,1.0,117615.0,Regular,Laptop,JSON,,,,,117615.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1192,2026-02-11,Kathmandu,Completed,Appliances,Samsung,3.0,54140.0,VIP,Appliances,JSON,,,,,162420.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1193,2026-03-13,Bhaktapur,Completed,TV,Sony,2.0,92248.0,Regular,TV,JSON,,,,,184496.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1194,2026-02-03,Kathmandu,Completed,Laptop,Samsung,1.0,119593.0,Guest,Laptop,JSON,,,,,119593.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1195,2026-01-02,Bhaktapur,Pending,Audio,Sony,2.0,,Guest,Audio,JSON,,,,,,2026,1,January,Q1,,,
+TX_ELEC_1196,2026-03-21,Bhaktapur,Completed,Laptop,Sony,2.0,126458.0,Regular,Laptop,JSON,,,,,252916.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1197,2026-01-18,Kathmandu,Pending,Audio,Apple,3.0,22391.0,Guest,Audio,JSON,,,,,67173.0,2026,1,January,Q1,,Mid-Range,Medium Check
+TX_ELEC_1198,2026-03-17,Pokhara,Completed,Laptop,Dell,1.0,125325.0,Guest,Laptop,JSON,,,,,125325.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1199,2026-02-14,Kathmandu,Completed,TV,Apple,2.0,97061.0,Regular,TV,JSON,,,,,194122.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1200,2026-03-23,Bhaktapur,Completed,Appliances,Apple,2.0,,VIP,Appliances,JSON,,,,,,2026,3,March,Q1,,,
+TX_ELEC_1201,2026-02-02,Bhaktapur,Completed,Laptop,Samsung,3.0,115312.0,Regular,Laptop,JSON,,,,,345936.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1202,2026-01-10,Biratnagar,Pending,TV,Samsung,2.0,88732.0,VIP,TV,JSON,,,,,177464.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1203,2026-03-02,Pokhara,Completed,Smartphone,Dell,2.0,90456.0,Regular,Smartphone,JSON,,,,,180912.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1204,2026-01-04,Bhaktapur,Completed,Laptop,LG,2.0,131604.0,Guest,Laptop,JSON,,,,,263208.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1205,2026-01-30,Lalitpur,Completed,Audio,LG,2.0,24153.0,VIP,Audio,JSON,,,,,48306.0,2026,1,January,Q1,,Mid-Range,Medium Check
+TX_ELEC_1206,2026-02-08,Pokhara,Completed,Smartphone,Apple,3.0,91739.0,Regular,Smartphone,JSON,,,,,275217.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1207,2026-02-25,Bhaktapur,Completed,Appliances,Sony,2.0,55028.0,Regular,Appliances,JSON,,,,,110056.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1208,2026-01-31,Bhaktapur,Completed,Audio,Sony,1.0,14840.0,VIP,Audio,JSON,,,,,14840.0,2026,1,January,Q1,,Budget,Low Check
+TX_ELEC_1209,2026-01-19,Bhaktapur,Completed,Laptop,LG,1.0,119324.0,VIP,Laptop,JSON,,,,,119324.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1210,2026-03-18,Biratnagar,Completed,Laptop,Sony,2.0,132592.0,VIP,Laptop,JSON,,,,,265184.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1211,2026-03-23,Bhaktapur,Completed,Appliances,LG,1.0,57895.0,VIP,Appliances,JSON,,,,,57895.0,2026,3,March,Q1,,Premium,Medium Check
+TX_ELEC_1212,2026-01-12,Kathmandu,Completed,Appliances,Sony,1.0,52359.0,Guest,Appliances,JSON,,,,,52359.0,2026,1,January,Q1,,Premium,Medium Check
+TX_ELEC_1213,2026-02-08,Pokhara,Completed,Appliances,Sony,3.0,44245.0,Regular,Appliances,JSON,,,,,132735.0,2026,2,February,Q1,,Mid-Range,High Check
+TX_ELEC_1214,2026-02-06,Kathmandu,Completed,Appliances,Apple,1.0,44084.0,Guest,Appliances,JSON,,,,,44084.0,2026,2,February,Q1,,Mid-Range,Medium Check
+TX_ELEC_1215,2026-02-27,Biratnagar,Completed,Audio,Samsung,3.0,19447.0,VIP,Audio,JSON,,,,,58341.0,2026,2,February,Q1,,Mid-Range,Medium Check
+TX_ELEC_1216,2026-03-15,Pokhara,Completed,TV,Samsung,3.0,89649.0,Guest,TV,JSON,,,,,268947.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1217,2026-03-14,Pokhara,Completed,Audio,Samsung,1.0,25358.0,Regular,Audio,JSON,,,,,25358.0,2026,3,March,Q1,,Mid-Range,Low Check
+TX_ELEC_1218,2026-03-25,Kathmandu,Completed,TV,Sony,2.0,85734.0,Regular,TV,JSON,,,,,171468.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1219,2026-02-13,Lalitpur,Pending,TV,Apple,1.0,80291.0,Guest,TV,JSON,,,,,80291.0,2026,2,February,Q1,,Premium,Medium Check
+TX_ELEC_1220,2026-02-09,Kathmandu,Completed,Laptop,Sony,2.0,117936.0,Guest,Laptop,JSON,,,,,235872.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1221,2026-03-16,Bhaktapur,Completed,Smartphone,Sony,3.0,96300.0,Guest,Smartphone,JSON,,,,,288900.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1222,2026-03-16,Lalitpur,Completed,Appliances,Samsung,1.0,45433.0,Guest,Appliances,JSON,,,,,45433.0,2026,3,March,Q1,,Mid-Range,Medium Check
+TX_ELEC_1223,2026-02-18,Kathmandu,Completed,Appliances,Apple,2.0,43949.0,VIP,Appliances,JSON,,,,,87898.0,2026,2,February,Q1,,Mid-Range,Medium Check
+TX_ELEC_1224,2026-03-24,Lalitpur,Completed,TV,Apple,1.0,94642.0,Regular,TV,JSON,,,,,94642.0,2026,3,March,Q1,,Premium,Medium Check
+TX_ELEC_1225,2026-01-31,Bhaktapur,Completed,Audio,LG,2.0,21481.0,VIP,Audio,JSON,,,,,42962.0,2026,1,January,Q1,,Mid-Range,Medium Check
+TX_ELEC_1226,2026-02-08,Pokhara,Completed,TV,Apple,3.0,86327.0,Guest,TV,JSON,,,,,258981.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1227,2026-01-23,Biratnagar,Completed,Audio,LG,1.0,27340.0,Regular,Audio,JSON,,,,,27340.0,2026,1,January,Q1,,Mid-Range,Low Check
+TX_ELEC_1228,2026-01-01,Lalitpur,Completed,Smartphone,Apple,2.0,87370.0,Guest,Smartphone,JSON,,,,,174740.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1229,2026-01-15,Kathmandu,Completed,Laptop,Apple,2.0,134527.0,Regular,Laptop,JSON,,,,,269054.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1230,2026-02-11,Lalitpur,Pending,Appliances,Sony,2.0,44795.0,Regular,Appliances,JSON,,,,,89590.0,2026,2,February,Q1,,Mid-Range,Medium Check
+TX_ELEC_1231,2026-01-11,Biratnagar,Completed,Appliances,Dell,1.0,44096.0,Guest,Appliances,JSON,,,,,44096.0,2026,1,January,Q1,,Mid-Range,Medium Check
+TX_ELEC_1232,2026-03-06,Lalitpur,Completed,Audio,LG,3.0,11722.0,Guest,Audio,JSON,,,,,35166.0,2026,3,March,Q1,,Budget,Medium Check
+TX_ELEC_1233,2026-03-10,Biratnagar,Completed,Smartphone,Sony,3.0,96750.0,VIP,Smartphone,JSON,,,,,290250.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1234,2026-02-23,Biratnagar,Completed,Appliances,Apple,1.0,58280.0,VIP,Appliances,JSON,,,,,58280.0,2026,2,February,Q1,,Premium,Medium Check
+TX_ELEC_1235,2026-02-18,Kathmandu,Completed,TV,LG,3.0,88001.0,Guest,TV,JSON,,,,,264003.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1236,2026-02-07,Bhaktapur,Completed,Appliances,Sony,2.0,58583.0,Regular,Appliances,JSON,,,,,117166.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1237,2026-01-06,Pokhara,Completed,Laptop,Samsung,3.0,116591.0,Guest,Laptop,JSON,,,,,349773.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1238,2026-03-23,Biratnagar,Completed,TV,Apple,2.0,98330.0,VIP,TV,JSON,,,,,196660.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1239,2026-01-16,Bhaktapur,Completed,Appliances,Apple,2.0,54763.0,VIP,Appliances,JSON,,,,,109526.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1240,2026-01-20,Biratnagar,Pending,Laptop,Apple,3.0,125188.0,VIP,Laptop,JSON,,,,,375564.0,2026,1,January,Q1,,Flagship,High Check
+TX_ELEC_1241,2026-03-02,Biratnagar,Completed,TV,Apple,3.0,94346.0,Guest,TV,JSON,,,,,283038.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1242,2026-01-15,Bhaktapur,Completed,TV,Dell,3.0,94522.0,Regular,TV,JSON,,,,,283566.0,2026,1,January,Q1,,Premium,High Check
+TX_ELEC_1243,2026-03-11,Lalitpur,Completed,Laptop,Samsung,3.0,128201.0,VIP,Laptop,JSON,,,,,384603.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1244,2026-03-29,Kathmandu,Completed,Laptop,Dell,2.0,122713.0,VIP,Laptop,JSON,,,,,245426.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1245,2026-02-08,Pokhara,Pending,Audio,LG,3.0,20775.0,VIP,Audio,JSON,,,,,62325.0,2026,2,February,Q1,,Mid-Range,Medium Check
+TX_ELEC_1246,2026-01-29,Pokhara,Completed,Appliances,Apple,1.0,54502.0,Regular,Appliances,JSON,,,,,54502.0,2026,1,January,Q1,,Premium,Medium Check
+TX_ELEC_1247,2026-02-02,Pokhara,Pending,Appliances,Apple,3.0,40348.0,VIP,Appliances,JSON,,,,,121044.0,2026,2,February,Q1,,Mid-Range,High Check
+TX_ELEC_1248,2026-03-24,Lalitpur,Completed,TV,Apple,3.0,97045.0,Regular,TV,JSON,,,,,291135.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1249,2026-02-08,Kathmandu,Completed,Laptop,Apple,3.0,127133.0,VIP,Laptop,JSON,,,,,381399.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1000,2026-02-17,Pokhara,Completed,Audio,Sony,1.0,23497.0,VIP,Audio,JSON,,,,,23497.0,2026,2,February,Q1,,Mid-Range,Low Check
+TX_ELEC_1001,2026-01-27,Lalitpur,Completed,Appliances,Sony,3.0,,Guest,Appliances,JSON,,,,,,2026,1,January,Q1,,,
+TX_ELEC_1002,2026-03-03,Lalitpur,Completed,Laptop,Samsung,1.0,134841.0,Guest,Laptop,JSON,,,,,134841.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1003,2026-03-12,Pokhara,Completed,Smartphone,LG,1.0,101439.0,Regular,Smartphone,JSON,,,,,101439.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1004,2026-03-12,Kathmandu,Completed,Appliances,LG,3.0,,Guest,Appliances,JSON,,,,,,2026,3,March,Q1,,,
+TX_ELEC_1005,2026-01-08,Lalitpur,Completed,Audio,Dell,2.0,18436.0,Regular,Audio,JSON,,,,,36872.0,2026,1,January,Q1,,Mid-Range,Medium Check
+TX_ELEC_1006,2026-01-05,Biratnagar,Completed,Appliances,Sony,1.0,46336.0,VIP,Appliances,JSON,,,,,46336.0,2026,1,January,Q1,,Mid-Range,Medium Check
+TX_ELEC_1007,2026-02-15,Pokhara,Completed,Smartphone,Sony,2.0,89040.0,Guest,Smartphone,JSON,,,,,178080.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1008,2026-02-11,Pokhara,Completed,Laptop,Sony,1.0,128371.0,VIP,Laptop,JSON,,,,,128371.0,2026,2,February,Q1,,Flagship,High Check
+TX_ELEC_1009,2026-02-07,Bhaktapur,Completed,Appliances,Samsung,3.0,42810.0,Guest,Appliances,JSON,,,,,128430.0,2026,2,February,Q1,,Mid-Range,High Check
+TX_ELEC_1010,2026-02-20,Kathmandu,Completed,Appliances,Dell,3.0,51070.0,Regular,Appliances,JSON,,,,,153210.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1011,2026-03-27,Pokhara,Completed,Smartphone,Samsung,2.0,91884.0,Guest,Smartphone,JSON,,,,,183768.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1012,2026-03-04,Biratnagar,Pending,Smartphone,Samsung,3.0,88134.0,Guest,Smartphone,JSON,,,,,264402.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1013,2026-02-21,Lalitpur,Completed,Audio,Apple,1.0,23472.0,VIP,Audio,JSON,,,,,23472.0,2026,2,February,Q1,,Mid-Range,Low Check
+TX_ELEC_1014,2026-03-09,Kathmandu,Pending,Appliances,Dell,2.0,59299.0,Regular,Appliances,JSON,,,,,118598.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1015,2026-03-31,Lalitpur,Completed,Appliances,LG,3.0,57157.0,VIP,Appliances,JSON,,,,,171471.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1016,2026-03-18,Kathmandu,Completed,Audio,Apple,2.0,15851.0,Guest,Audio,JSON,,,,,31702.0,2026,3,March,Q1,,Mid-Range,Medium Check
+TX_ELEC_1017,2026-03-15,Lalitpur,Pending,Laptop,Sony,3.0,124035.0,VIP,Laptop,JSON,,,,,372105.0,2026,3,March,Q1,,Flagship,High Check
+TX_ELEC_1018,2026-03-10,Biratnagar,Completed,Audio,Sony,1.0,21997.0,Guest,Audio,JSON,,,,,21997.0,2026,3,March,Q1,,Mid-Range,Low Check
+TX_ELEC_1019,2026-02-22,Lalitpur,Pending,Appliances,Samsung,2.0,59579.0,Guest,Appliances,JSON,,,,,119158.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1020,2026-02-02,Kathmandu,Pending,TV,Sony,2.0,95437.0,VIP,TV,JSON,,,,,190874.0,2026,2,February,Q1,,Premium,High Check
+TX_ELEC_1021,2026-03-19,Pokhara,Completed,Audio,Samsung,2.0,27496.0,VIP,Audio,JSON,,,,,54992.0,2026,3,March,Q1,,Mid-Range,Medium Check
+TX_ELEC_1022,2026-01-16,Kathmandu,Completed,Audio,Sony,3.0,27010.0,Guest,Audio,JSON,,,,,81030.0,2026,1,January,Q1,,Mid-Range,Medium Check
+TX_ELEC_1023,2026-03-18,Biratnagar,Completed,Smartphone,Samsung,3.0,88595.0,Regular,Smartphone,JSON,,,,,265785.0,2026,3,March,Q1,,Premium,High Check
+TX_ELEC_1024,2026-01-25,Bhaktapur,Completed,Audio,Sony,3.0,25856.0,Regular,Audio,JSON,,,,,77568.0,2026,1,January,Q1,,Mid-Range,Medium Check
+POS_LOG_2000,2026-03-26,Kathmandu,,,,8.0,175696.48,,Bluetooth Speaker,CSV,New Road Electronics,EMP_101,19.0,Card,1405571.84,2026,3,March,Q1,18-25,Flagship,
+POS_LOG_2001,2026-04-18,Biratnagar,,,,3.0,150262.36,,Microwave Oven,CSV,Main Road Digital Hub,EMP_107,69.0,Fonepay,450787.07999999996,2026,4,April,Q2,50+,Flagship,High Check
+POS_LOG_2002,2026-02-10,Pokhara,,,,9.0,70808.15,,Microwave Oven,CSV,Lakeside Tech Zone,EMP_106,45.0,Cash,637273.35,2026,2,February,Q1,36-50,Premium,High Check
+POS_LOG_2003,2026-01-17,Lalitpur,,,,5.0,138028.62,,Gaming Laptop,CSV,Patan Electronics Square,EMP_110,41.0,Cash,690143.1,2026,1,January,Q1,36-50,Flagship,High Check
+POS_LOG_2004,2026-01-13,Pokhara,,,,6.0,55417.01,,Flagship Smartphone,CSV,Lakeside Tech Zone,EMP_109,15.0,Cash,332502.06,2026,1,January,Q1,18-25,Premium,High Check
+POS_LOG_2005,2026-04-23,Lalitpur,,,,2.0,154160.36,,Home Refrigerator,CSV,Jawalakhel Smart Center,EMP_107,64.0,Cash,308320.72,2026,4,April,Q2,50+,Flagship,High Check
+POS_LOG_2006,2026-04-27,Bhaktapur,,,,7.0,137536.85,,Flagship Smartphone,CSV,Suryabinayak Mega Tech,EMP_105,37.0,Cash,962757.9500000001,2026,4,April,Q2,36-50,Flagship,High Check
+POS_LOG_2007,2026-01-04,Pokhara,,,,6.0,29104.65,,Home Refrigerator,CSV,Prithvi Chowk Appliances,EMP_109,27.0,Fonepay,174627.90000000002,2026,1,January,Q1,26-35,Mid-Range,High Check
+POS_LOG_2008,2026-04-25,Bhaktapur,,,,3.0,29852.0,,Noise Cancelling Headphones,CSV,Suryabinayak Mega Tech,EMP_106,73.0,Fonepay,89556.0,2026,4,April,Q2,50+,Mid-Range,Medium Check
+POS_LOG_2009,2026-01-21,Lalitpur,,,,3.0,83679.65,,Gaming Laptop,CSV,Patan Electronics Square,EMP_114,73.0,Fonepay,251038.94999999998,2026,1,January,Q1,50+,Premium,High Check
+POS_LOG_2010,2026-01-28,Kathmandu,,,,6.0,89556.81,,4K Smart TV,CSV,MahaBouddha Gadget Hub,EMP_105,48.0,Card,537340.86,2026,1,January,Q1,36-50,Premium,High Check
+POS_LOG_2011,2026-03-26,Biratnagar,,,,2.0,174344.5,,Ultrabook,CSV,Main Road Digital Hub,EMP_108,68.0,Cash,348689.0,2026,3,March,Q1,50+,Flagship,High Check
+POS_LOG_2012,2026-02-02,Kathmandu,,,,5.0,93161.75,,Noise Cancelling Headphones,CSV,MahaBouddha Gadget Hub,EMP_110,24.0,Fonepay,465808.75,2026,2,February,Q1,18-25,Premium,High Check
+POS_LOG_2013,2026-01-15,Pokhara,,,,9.0,124488.95,,Flagship Smartphone,CSV,Lakeside Tech Zone,EMP_114,65.0,Fonepay,1120400.55,2026,1,January,Q1,50+,Flagship,
+POS_LOG_2014,2026-03-09,Biratnagar,,,,4.0,14960.67,,Bluetooth Speaker,CSV,Main Road Digital Hub,EMP_108,52.0,Cash,59842.68,2026,3,March,Q1,50+,Budget,Medium Check
+POS_LOG_2015,2026-03-06,Bhaktapur,,,,9.0,72596.15,,Bluetooth Speaker,CSV,Suryabinayak Mega Tech,EMP_107,33.0,Fonepay,653365.35,2026,3,March,Q1,26-35,Premium,High Check
+POS_LOG_2016,2026-02-23,Bhaktapur,,,,8.0,133845.69,,OLED Display,CSV,Suryabinayak Mega Tech,EMP_110,46.0,Cash,1070765.52,2026,2,February,Q1,36-50,Flagship,
+POS_LOG_2017,2026-01-12,Kathmandu,,,,4.0,134056.22,,4K Smart TV,CSV,New Road Electronics,EMP_103,48.0,Fonepay,536224.88,2026,1,January,Q1,36-50,Flagship,High Check
+POS_LOG_2018,2026-01-10,Biratnagar,,,,8.0,134525.37,,Home Refrigerator,CSV,Main Road Digital Hub,EMP_108,67.0,Cash,1076202.96,2026,1,January,Q1,50+,Flagship,
+POS_LOG_2019,2026-01-04,Biratnagar,,,,6.0,71962.49,,4K Smart TV,CSV,Main Road Digital Hub,EMP_112,36.0,Card,431774.94000000006,2026,1,January,Q1,36-50,Premium,High Check
+POS_LOG_2020,2026-04-11,Pokhara,,,,3.0,153485.11,,Microwave Oven,CSV,Lakeside Tech Zone,EMP_113,45.0,Cash,460455.32999999996,2026,4,April,Q2,36-50,Flagship,High Check
+POS_LOG_2021,2026-01-18,Pokhara,,,,9.0,170343.39,,Gaming Laptop,CSV,Lakeside Tech Zone,EMP_114,68.0,Cash,1533090.5100000002,2026,1,January,Q1,50+,Flagship,
+POS_LOG_2022,2026-04-26,Pokhara,,,,1.0,131359.23,,Home Refrigerator,CSV,Lakeside Tech Zone,EMP_101,78.0,Fonepay,131359.23,2026,4,April,Q2,50+,Flagship,High Check
+POS_LOG_2023,2026-03-17,Biratnagar,,,,7.0,54486.03,,Microwave Oven,CSV,Main Road Digital Hub,EMP_101,77.0,Cash,381402.20999999996,2026,3,March,Q1,50+,Premium,High Check
+POS_LOG_2024,2026-02-14,Kathmandu,,,,5.0,145657.95,,4K Smart TV,CSV,Durbar Marg Apple Store,EMP_104,70.0,Card,728289.75,2026,2,February,Q1,50+,Flagship,High Check
+POS_LOG_2025,2026-03-21,Lalitpur,,,,5.0,97127.05,,4K Smart TV,CSV,Jawalakhel Smart Center,EMP_108,22.0,Fonepay,485635.25,2026,3,March,Q1,18-25,Premium,High Check
+POS_LOG_2026,2026-03-11,Pokhara,,,,8.0,52878.65,,Bluetooth Speaker,CSV,Prithvi Chowk Appliances,EMP_113,71.0,Cash,423029.2,2026,3,March,Q1,50+,Premium,High Check
+POS_LOG_2027,2026-03-31,Biratnagar,,,,9.0,103338.65,,Noise Cancelling Headphones,CSV,Main Road Digital Hub,EMP_114,25.0,Cash,930047.85,2026,3,March,Q1,18-25,Flagship,High Check
+POS_LOG_2028,2026-02-02,Bhaktapur,,,,5.0,72013.69,,Flagship Smartphone,CSV,Suryabinayak Mega Tech,EMP_104,27.0,Fonepay,360068.45,2026,2,February,Q1,26-35,Premium,High Check
+POS_LOG_2029,2026-01-18,Kathmandu,,,,5.0,-8480.07,,Microwave Oven,CSV,MahaBouddha Gadget Hub,EMP_110,39.0,Cash,-42400.35,2026,1,January,Q1,36-50,Budget,Low Check
+POS_LOG_2030,2026-04-28,Lalitpur,,,,,135450.06,,Gaming Laptop,CSV,Jawalakhel Smart Center,EMP_103,45.0,Fonepay,,2026,4,April,Q2,36-50,Flagship,
+POS_LOG_2031,2026-02-28,Lalitpur,,,,2.0,152049.21,,Home Refrigerator,CSV,Jawalakhel Smart Center,EMP_104,25.0,Card,304098.42,2026,2,February,Q1,18-25,Flagship,High Check
+POS_LOG_2032,2026-02-06,Lalitpur,,,,2.0,46937.28,,OLED Display,CSV,Patan Electronics Square,EMP_106,22.0,Cash,93874.56,2026,2,February,Q1,18-25,Mid-Range,Medium Check
+POS_LOG_2033,2026-02-26,Biratnagar,,,,8.0,98497.39,,Noise Cancelling Headphones,CSV,Main Road Digital Hub,EMP_113,30.0,Cash,787979.12,2026,2,February,Q1,26-35,Premium,High Check
+POS_LOG_2034,2026-02-07,Bhaktapur,,,,7.0,89957.69,,Ultrabook,CSV,Suryabinayak Mega Tech,EMP_110,77.0,Cash,629703.8300000001,2026,2,February,Q1,50+,Premium,High Check
+POS_LOG_2035,2026-04-26,Kathmandu,,,,1.0,154581.84,,Flagship Smartphone,CSV,Durbar Marg Apple Store,EMP_103,45.0,Fonepay,154581.84,2026,4,April,Q2,36-50,Flagship,High Check
+POS_LOG_2036,2026-03-07,Kathmandu,,,,1.0,68410.26,,Noise Cancelling Headphones,CSV,Durbar Marg Apple Store,EMP_114,36.0,Cash,68410.26,2026,3,March,Q1,36-50,Premium,Medium Check
+POS_LOG_2037,2026-03-21,Pokhara,,,,4.0,128836.66,,4K Smart TV,CSV,Lakeside Tech Zone,EMP_111,46.0,Fonepay,515346.64,2026,3,March,Q1,36-50,Flagship,High Check
+POS_LOG_2038,2026-01-19,Pokhara,,,,3.0,67343.0,,Noise Cancelling Headphones,CSV,Lakeside Tech Zone,EMP_111,19.0,Fonepay,202029.0,2026,1,January,Q1,18-25,Premium,High Check
+POS_LOG_2039,2026-02-09,Lalitpur,,,,3.0,117622.56,,Gaming Laptop,CSV,Patan Electronics Square,EMP_103,75.0,Fonepay,352867.68,2026,2,February,Q1,50+,Flagship,High Check
+POS_LOG_2040,2026-03-25,Lalitpur,,,,8.0,29870.72,,Flagship Smartphone,CSV,Patan Electronics Square,EMP_102,77.0,Fonepay,238965.76,2026,3,March,Q1,50+,Mid-Range,High Check
+POS_LOG_2041,2026-02-03,Lalitpur,,,,4.0,-145502.95,,Flagship Smartphone,CSV,Patan Electronics Square,EMP_102,77.0,Fonepay,-582011.8,2026,2,February,Q1,50+,Budget,Low Check
+POS_LOG_2042,2026-02-01,Kathmandu,,,,7.0,85737.13,,Home Refrigerator,CSV,New Road Electronics,EMP_107,35.0,Fonepay,600159.91,2026,2,February,Q1,26-35,Premium,High Check
+POS_LOG_2043,2026-01-03,Biratnagar,,,,2.0,14051.86,,Noise Cancelling Headphones,CSV,Main Road Digital Hub,EMP_109,60.0,Card,28103.72,2026,1,January,Q1,50+,Budget,Low Check
+POS_LOG_2044,2026-03-03,Biratnagar,,,,6.0,83235.61,,Flagship Smartphone,CSV,Main Road Digital Hub,EMP_107,34.0,Card,499413.66000000003,2026,3,March,Q1,26-35,Premium,High Check
+POS_LOG_2045,2026-02-04,Lalitpur,,,,3.0,17671.07,,Microwave Oven,CSV,Jawalakhel Smart Center,EMP_109,25.0,Fonepay,53013.21,2026,2,February,Q1,18-25,Mid-Range,Medium Check
+POS_LOG_2046,2026-04-13,Kathmandu,,,,1.0,24430.9,,Gaming Laptop,CSV,Durbar Marg Apple Store,EMP_110,37.0,Card,24430.9,2026,4,April,Q2,36-50,Mid-Range,Low Check
+POS_LOG_2047,2026-01-05,Bhaktapur,,,,9.0,98581.54,,Ultrabook,CSV,Suryabinayak Mega Tech,EMP_114,42.0,Cash,887233.86,2026,1,January,Q1,36-50,Premium,High Check
+POS_LOG_2048,2026-04-11,Pokhara,,,,7.0,97381.5,,Gaming Laptop,CSV,Lakeside Tech Zone,EMP_105,19.0,Cash,681670.5,2026,4,April,Q2,18-25,Premium,High Check
+POS_LOG_2049,2026-03-27,Lalitpur,,,,7.0,31763.65,,Home Refrigerator,CSV,Patan Electronics Square,EMP_101,32.0,Fonepay,222345.55000000002,2026,3,March,Q1,26-35,Mid-Range,High Check
+POS_LOG_2050,2026-02-08,Lalitpur,,,,1.0,77016.06,,Mid-Range Phone,CSV,Patan Electronics Square,EMP_112,69.0,Fonepay,77016.06,2026,2,February,Q1,50+,Premium,Medium Check
+POS_LOG_2051,2026-03-01,Kathmandu,,,,,162071.8,,Mid-Range Phone,CSV,New Road Electronics,EMP_107,60.0,Fonepay,,2026,3,March,Q1,50+,Flagship,
+POS_LOG_2052,2026-03-04,Pokhara,,,,5.0,106174.87,,Flagship Smartphone,CSV,Prithvi Chowk Appliances,EMP_106,21.0,Card,530874.35,2026,3,March,Q1,18-25,Flagship,High Check
+POS_LOG_2053,2026-03-10,Pokhara,,,,6.0,128717.44,,Mid-Range Phone,CSV,Prithvi Chowk Appliances,EMP_101,70.0,Fonepay,772304.64,2026,3,March,Q1,50+,Flagship,High Check
+POS_LOG_2054,2026-03-14,Lalitpur,,,,3.0,136657.9,,Flagship Smartphone,CSV,Jawalakhel Smart Center,EMP_111,17.0,Cash,409973.69999999995,2026,3,March,Q1,18-25,Flagship,High Check
+POS_LOG_2055,2026-03-11,Kathmandu,,,,7.0,118056.59,,4K Smart TV,CSV,Durbar Marg Apple Store,EMP_114,34.0,Card,826396.13,2026,3,March,Q1,26-35,Flagship,High Check
+POS_LOG_2056,2026-01-20,Kathmandu,,,,4.0,105069.12,,Ultrabook,CSV,Durbar Marg Apple Store,EMP_106,61.0,Cash,420276.48,2026,1,January,Q1,50+,Flagship,High Check
+POS_LOG_2057,2026-01-16,Biratnagar,,,,1.0,139592.23,,Noise Cancelling Headphones,CSV,Main Road Digital Hub,EMP_113,67.0,Card,139592.23,2026,1,January,Q1,50+,Flagship,High Check
+POS_LOG_2058,2026-04-07,Biratnagar,,,,6.0,75876.19,,Home Refrigerator,CSV,Main Road Digital Hub,EMP_110,15.0,Fonepay,455257.14,2026,4,April,Q2,18-25,Premium,High Check
+POS_LOG_2059,2026-02-28,Kathmandu,,,,6.0,118800.97,,Home Refrigerator,CSV,New Road Electronics,EMP_109,49.0,Cash,712805.8200000001,2026,2,February,Q1,36-50,Flagship,High Check
+POS_LOG_2060,2026-02-26,Biratnagar,,,,,165789.09,,Bluetooth Speaker,CSV,Main Road Digital Hub,EMP_106,33.0,Cash,,2026,2,February,Q1,26-35,Flagship,
+POS_LOG_2061,2026-04-12,Lalitpur,,,,4.0,7721.99,,Microwave Oven,CSV,Jawalakhel Smart Center,EMP_106,36.0,Fonepay,30887.96,2026,4,April,Q2,36-50,Budget,Medium Check
+POS_LOG_2062,2026-02-22,Pokhara,,,,9.0,114300.86,,Microwave Oven,CSV,Prithvi Chowk Appliances,EMP_106,61.0,Fonepay,1028707.74,2026,2,February,Q1,50+,Flagship,
+POS_LOG_2063,2026-02-08,Lalitpur,,,,5.0,111226.71,,Ultrabook,CSV,Jawalakhel Smart Center,EMP_107,42.0,Cash,556133.55,2026,2,February,Q1,36-50,Flagship,High Check
+POS_LOG_2064,2026-01-29,Biratnagar,,,,5.0,84607.85,,Flagship Smartphone,CSV,Main Road Digital Hub,EMP_114,37.0,Cash,423039.25,2026,1,January,Q1,36-50,Premium,High Check
+POS_LOG_2065,2026-01-17,Biratnagar,,,,6.0,29277.04,,Microwave Oven,CSV,Main Road Digital Hub,EMP_107,34.0,Card,175662.24,2026,1,January,Q1,26-35,Mid-Range,High Check
+POS_LOG_2066,2026-03-11,Bhaktapur,,,,4.0,103070.79,,Home Refrigerator,CSV,Suryabinayak Mega Tech,EMP_108,57.0,Cash,412283.16,2026,3,March,Q1,50+,Flagship,High Check
+POS_LOG_2067,2026-02-16,Biratnagar,,,,7.0,-111140.78,,OLED Display,CSV,Main Road Digital Hub,EMP_110,23.0,Cash,-777985.46,2026,2,February,Q1,18-25,Budget,Low Check
+POS_LOG_2068,2026-03-10,Biratnagar,,,,6.0,179196.63,,Ultrabook,CSV,Main Road Digital Hub,EMP_109,45.0,Fonepay,1075179.78,2026,3,March,Q1,36-50,Flagship,
+POS_LOG_2069,2026-04-14,Pokhara,,,,5.0,178921.28,,Bluetooth Speaker,CSV,Lakeside Tech Zone,EMP_105,26.0,Cash,894606.4,2026,4,April,Q2,26-35,Flagship,High Check
+POS_LOG_2070,2026-01-14,Biratnagar,,,,6.0,91574.72,,Gaming Laptop,CSV,Main Road Digital Hub,EMP_105,68.0,Fonepay,549448.3200000001,2026,1,January,Q1,50+,Premium,High Check
+POS_LOG_2071,2026-03-30,Biratnagar,,,,5.0,63036.74,,4K Smart TV,CSV,Main Road Digital Hub,EMP_108,75.0,Fonepay,315183.7,2026,3,March,Q1,50+,Premium,High Check
+POS_LOG_2072,2026-01-31,Pokhara,,,,1.0,179985.47,,OLED Display,CSV,Lakeside Tech Zone,EMP_104,19.0,Cash,179985.47,2026,1,January,Q1,18-25,Flagship,High Check
+POS_LOG_2073,2026-03-29,Bhaktapur,,,,3.0,81572.39,,Home Refrigerator,CSV,Suryabinayak Mega Tech,EMP_109,73.0,Fonepay,244717.16999999998,2026,3,March,Q1,50+,Premium,High Check
+POS_LOG_2074,2026-03-26,Kathmandu,,,,6.0,160497.26,,Flagship Smartphone,CSV,New Road Electronics,EMP_113,53.0,Fonepay,962983.56,2026,3,March,Q1,50+,Flagship,High Check
+POS_LOG_2075,2026-03-12,Bhaktapur,,,,9.0,29027.55,,Flagship Smartphone,CSV,Suryabinayak Mega Tech,EMP_101,53.0,Card,261247.94999999998,2026,3,March,Q1,50+,Mid-Range,High Check
+POS_LOG_2076,2026-04-22,Pokhara,,,,7.0,55218.19,,4K Smart TV,CSV,Prithvi Chowk Appliances,EMP_105,30.0,Cash,386527.33,2026,4,April,Q2,26-35,Premium,High Check
+POS_LOG_2077,2026-01-14,Lalitpur,,,,1.0,26918.23,,4K Smart TV,CSV,Jawalakhel Smart Center,EMP_107,31.0,Cash,26918.23,2026,1,January,Q1,26-35,Mid-Range,Low Check
+POS_LOG_2078,2026-01-21,Pokhara,,,,3.0,129362.73,,Mid-Range Phone,CSV,Lakeside Tech Zone,EMP_103,19.0,Fonepay,388088.19,2026,1,January,Q1,18-25,Flagship,High Check
+POS_LOG_2079,2026-04-04,Pokhara,,,,5.0,81135.88,,Mid-Range Phone,CSV,Lakeside Tech Zone,EMP_101,68.0,Fonepay,405679.4,2026,4,April,Q2,50+,Premium,High Check
+POS_LOG_2080,2026-02-19,Bhaktapur,,,,9.0,64410.69,,Flagship Smartphone,CSV,Suryabinayak Mega Tech,EMP_112,73.0,Cash,579696.21,2026,2,February,Q1,50+,Premium,High Check
+POS_LOG_2081,2026-03-27,Biratnagar,,,,3.0,168208.2,,Ultrabook,CSV,Main Road Digital Hub,EMP_106,45.0,Fonepay,504624.60000000003,2026,3,March,Q1,36-50,Flagship,High Check
+POS_LOG_2082,2026-02-02,Lalitpur,,,,8.0,71493.14,,Bluetooth Speaker,CSV,Patan Electronics Square,EMP_107,32.0,Fonepay,571945.12,2026,2,February,Q1,26-35,Premium,High Check
+POS_LOG_2083,2026-01-11,Lalitpur,,,,9.0,101897.8,,Noise Cancelling Headphones,CSV,Jawalakhel Smart Center,EMP_114,79.0,Fonepay,917080.2000000001,2026,1,January,Q1,50+,Flagship,High Check
+POS_LOG_2084,2026-03-27,Kathmandu,,,,1.0,27947.18,,Ultrabook,CSV,Durbar Marg Apple Store,EMP_114,61.0,Fonepay,27947.18,2026,3,March,Q1,50+,Mid-Range,Low Check
+POS_LOG_2085,2026-04-27,Kathmandu,,,,1.0,30077.63,,Microwave Oven,CSV,New Road Electronics,EMP_104,36.0,Fonepay,30077.63,2026,4,April,Q2,36-50,Mid-Range,Medium Check
+POS_LOG_2086,2026-04-05,Kathmandu,,,,7.0,128483.07,,Gaming Laptop,CSV,New Road Electronics,EMP_111,73.0,Fonepay,899381.49,2026,4,April,Q2,50+,Flagship,High Check
+POS_LOG_2087,2026-04-23,Lalitpur,,,,5.0,9939.24,,Bluetooth Speaker,CSV,Patan Electronics Square,EMP_103,50.0,Fonepay,49696.2,2026,4,April,Q2,36-50,Budget,Medium Check
+POS_LOG_2088,2026-04-09,Pokhara,,,,4.0,92273.47,,Bluetooth Speaker,CSV,Prithvi Chowk Appliances,EMP_110,19.0,Cash,369093.88,2026,4,April,Q2,18-25,Premium,High Check
+POS_LOG_2089,2026-01-09,Lalitpur,,,,7.0,123577.21,,Ultrabook,CSV,Patan Electronics Square,EMP_102,29.0,Cash,865040.4700000001,2026,1,January,Q1,26-35,Flagship,High Check
+POS_LOG_2090,2026-02-23,Kathmandu,,,,7.0,23624.4,,4K Smart TV,CSV,MahaBouddha Gadget Hub,EMP_111,46.0,Fonepay,165370.80000000002,2026,2,February,Q1,36-50,Mid-Range,High Check
+POS_LOG_2091,2026-04-29,Lalitpur,,,,2.0,82832.8,,Bluetooth Speaker,CSV,Jawalakhel Smart Center,EMP_110,61.0,Fonepay,165665.6,2026,4,April,Q2,50+,Premium,High Check
+POS_LOG_2092,2026-02-04,Kathmandu,,,,8.0,113835.71,,Gaming Laptop,CSV,New Road Electronics,EMP_107,45.0,Fonepay,910685.68,2026,2,February,Q1,36-50,Flagship,High Check
+POS_LOG_2093,2026-01-16,Lalitpur,,,,,151560.11,,Flagship Smartphone,CSV,Jawalakhel Smart Center,EMP_114,42.0,Cash,,2026,1,January,Q1,36-50,Flagship,
+POS_LOG_2094,2026-03-24,Lalitpur,,,,6.0,62654.49,,Bluetooth Speaker,CSV,Patan Electronics Square,EMP_107,58.0,Cash,375926.94,2026,3,March,Q1,50+,Premium,High Check
+POS_LOG_2095,2026-02-10,Bhaktapur,,,,2.0,57104.88,,Noise Cancelling Headphones,CSV,Suryabinayak Mega Tech,EMP_111,37.0,Card,114209.76,2026,2,February,Q1,36-50,Premium,High Check
+POS_LOG_2096,2026-03-01,Lalitpur,,,,8.0,104467.99,,Gaming Laptop,CSV,Patan Electronics Square,EMP_106,20.0,Card,835743.92,2026,3,March,Q1,18-25,Flagship,High Check
+POS_LOG_2097,2026-04-24,Pokhara,,,,8.0,161075.21,,Noise Cancelling Headphones,CSV,Lakeside Tech Zone,EMP_101,22.0,Cash,1288601.68,2026,4,April,Q2,18-25,Flagship,
+POS_LOG_2098,2026-01-24,Bhaktapur,,,,,63209.32,,OLED Display,CSV,Suryabinayak Mega Tech,EMP_102,72.0,Cash,,2026,1,January,Q1,50+,Premium,
+POS_LOG_2099,2026-01-30,Biratnagar,,,,3.0,102189.53,,OLED Display,CSV,Main Road Digital Hub,EMP_106,44.0,Fonepay,306568.58999999997,2026,1,January,Q1,36-50,Flagship,High Check
+POS_LOG_2100,2026-04-17,Pokhara,,,,1.0,139231.91,,Bluetooth Speaker,CSV,Lakeside Tech Zone,EMP_106,40.0,Card,139231.91,2026,4,April,Q2,36-50,Flagship,High Check
+POS_LOG_2101,2026-04-04,Biratnagar,,,,8.0,19888.12,,Mid-Range Phone,CSV,Main Road Digital Hub,EMP_101,59.0,Fonepay,159104.96,2026,4,April,Q2,50+,Mid-Range,High Check
+POS_LOG_2102,2026-02-08,Pokhara,,,,,15666.9,,Flagship Smartphone,CSV,Lakeside Tech Zone,EMP_107,44.0,Fonepay,,2026,2,February,Q1,36-50,Mid-Range,
+POS_LOG_2103,2026-02-11,Bhaktapur,,,,3.0,91763.18,,Home Refrigerator,CSV,Suryabinayak Mega Tech,EMP_103,18.0,Fonepay,275289.54,2026,2,February,Q1,18-25,Premium,High Check
+POS_LOG_2104,2026-04-20,Biratnagar,,,,3.0,14877.36,,4K Smart TV,CSV,Main Road Digital Hub,EMP_102,56.0,Fonepay,44632.08,2026,4,April,Q2,50+,Budget,Medium Check
+POS_LOG_2105,2026-01-05,Lalitpur,,,,4.0,123695.65,,Mid-Range Phone,CSV,Patan Electronics Square,EMP_107,32.0,Cash,494782.6,2026,1,January,Q1,26-35,Flagship,High Check
+POS_LOG_2106,2026-03-02,Biratnagar,,,,6.0,-101645.21,,Ultrabook,CSV,Main Road Digital Hub,EMP_107,54.0,Card,-609871.26,2026,3,March,Q1,50+,Budget,Low Check
+POS_LOG_2107,2026-04-21,Pokhara,,,,9.0,57962.05,,Microwave Oven,CSV,Lakeside Tech Zone,EMP_108,51.0,Fonepay,521658.45,2026,4,April,Q2,50+,Premium,High Check
+POS_LOG_2108,2026-02-13,Kathmandu,,,,5.0,90482.4,,4K Smart TV,CSV,Durbar Marg Apple Store,EMP_109,36.0,Khalti,452412.0,2026,2,February,Q1,36-50,Premium,High Check
+POS_LOG_2109,2026-02-16,Pokhara,,,,2.0,53733.48,,Noise Cancelling Headphones,CSV,Lakeside Tech Zone,EMP_106,45.0,Fonepay,107466.96,2026,2,February,Q1,36-50,Premium,High Check
+POS_LOG_2110,2026-02-02,Lalitpur,,,,8.0,118745.06,,Flagship Smartphone,CSV,Patan Electronics Square,EMP_106,62.0,Fonepay,949960.48,2026,2,February,Q1,50+,Flagship,High Check
+POS_LOG_2111,2026-04-28,Kathmandu,,,,4.0,81439.32,,Noise Cancelling Headphones,CSV,New Road Electronics,EMP_106,26.0,Cash,325757.28,2026,4,April,Q2,26-35,Premium,High Check
+POS_LOG_2112,2026-04-05,Lalitpur,,,,8.0,79534.29,,Mid-Range Phone,CSV,Patan Electronics Square,EMP_104,33.0,Cash,636274.32,2026,4,April,Q2,26-35,Premium,High Check
+POS_LOG_2113,2026-03-02,Lalitpur,,,,2.0,89914.69,,4K Smart TV,CSV,Jawalakhel Smart Center,EMP_111,29.0,Fonepay,179829.38,2026,3,March,Q1,26-35,Premium,High Check
+POS_LOG_2114,2026-01-09,Pokhara,,,,3.0,43988.17,,Gaming Laptop,CSV,Prithvi Chowk Appliances,EMP_113,15.0,Card,131964.51,2026,1,January,Q1,18-25,Mid-Range,High Check
+POS_LOG_2115,2026-01-16,Kathmandu,,,,5.0,125982.53,,OLED Display,CSV,Durbar Marg Apple Store,EMP_110,43.0,Cash,629912.65,2026,1,January,Q1,36-50,Flagship,High Check
+POS_LOG_2116,2026-01-22,Bhaktapur,,,,6.0,149827.0,,4K Smart TV,CSV,Suryabinayak Mega Tech,EMP_105,48.0,Card,898962.0,2026,1,January,Q1,36-50,Flagship,High Check
+POS_LOG_2117,2026-03-18,Bhaktapur,,,,7.0,43284.35,,Bluetooth Speaker,CSV,Suryabinayak Mega Tech,EMP_103,37.0,Cash,302990.45,2026,3,March,Q1,36-50,Mid-Range,High Check
+POS_LOG_2118,2026-04-30,Biratnagar,,,,8.0,128929.31,,Bluetooth Speaker,CSV,Main Road Digital Hub,EMP_102,77.0,Fonepay,1031434.48,2026,4,April,Q2,50+,Flagship,
+POS_LOG_2119,2026-04-16,Pokhara,,,,9.0,138986.04,,Mid-Range Phone,CSV,Lakeside Tech Zone,EMP_108,69.0,Fonepay,1250874.36,2026,4,April,Q2,50+,Flagship,
+POS_LOG_2120,2026-02-26,Biratnagar,,,,2.0,166309.58,,Noise Cancelling Headphones,CSV,Main Road Digital Hub,EMP_102,23.0,Fonepay,332619.16,2026,2,February,Q1,18-25,Flagship,High Check
+POS_LOG_2121,2026-04-18,Biratnagar,,,,7.0,39823.45,,Ultrabook,CSV,Main Road Digital Hub,EMP_103,35.0,Fonepay,278764.14999999997,2026,4,April,Q2,26-35,Mid-Range,High Check
+POS_LOG_2122,2026-04-27,Pokhara,,,,7.0,162741.52,,Home Refrigerator,CSV,Prithvi Chowk Appliances,EMP_110,37.0,Cash,1139190.64,2026,4,April,Q2,36-50,Flagship,
+POS_LOG_2123,2026-01-30,Kathmandu,,,,4.0,28308.28,,Mid-Range Phone,CSV,Durbar Marg Apple Store,EMP_111,55.0,Fonepay,113233.12,2026,1,January,Q1,50+,Mid-Range,High Check
+POS_LOG_2124,2026-02-08,Lalitpur,,,,2.0,123382.19,,Mid-Range Phone,CSV,Patan Electronics Square,EMP_103,44.0,Cash,246764.38,2026,2,February,Q1,36-50,Flagship,High Check
+POS_LOG_2125,2026-03-06,Kathmandu,,,,2.0,82414.27,,4K Smart TV,CSV,Durbar Marg Apple Store,EMP_109,78.0,Cash,164828.54,2026,3,March,Q1,50+,Premium,High Check
+POS_LOG_2126,2026-03-01,Pokhara,,,,1.0,33586.73,,Mid-Range Phone,CSV,Lakeside Tech Zone,EMP_103,63.0,Fonepay,33586.73,2026,3,March,Q1,50+,Mid-Range,Medium Check
+POS_LOG_2127,2026-01-10,Lalitpur,,,,7.0,47431.41,,4K Smart TV,CSV,Patan Electronics Square,EMP_106,61.0,Cash,332019.87,2026,1,January,Q1,50+,Mid-Range,High Check
+POS_LOG_2128,2026-02-28,Kathmandu,,,,1.0,26203.34,,Flagship Smartphone,CSV,New Road Electronics,EMP_112,79.0,Cash,26203.34,2026,2,February,Q1,50+,Mid-Range,Low Check
+POS_LOG_2129,2026-02-08,Kathmandu,,,,7.0,94789.2,,OLED Display,CSV,New Road Electronics,EMP_106,62.0,Fonepay,663524.4,2026,2,February,Q1,50+,Premium,High Check
+POS_LOG_2130,2026-04-09,Kathmandu,,,,5.0,140348.99,,OLED Display,CSV,New Road Electronics,EMP_101,21.0,Fonepay,701744.95,2026,4,April,Q2,18-25,Flagship,High Check
+POS_LOG_2131,2026-01-01,Kathmandu,,,,9.0,101189.11,,Noise Cancelling Headphones,CSV,New Road Electronics,EMP_105,62.0,Cash,910701.99,2026,1,January,Q1,50+,Flagship,High Check
+POS_LOG_2132,2026-02-23,Lalitpur,,,,4.0,91609.55,,Flagship Smartphone,CSV,Patan Electronics Square,EMP_110,69.0,Cash,366438.2,2026,2,February,Q1,50+,Premium,High Check
+POS_LOG_2133,2026-01-26,Biratnagar,,,,7.0,150537.04,,Microwave Oven,CSV,Main Road Digital Hub,EMP_102,53.0,Card,1053759.28,2026,1,January,Q1,50+,Flagship,
+POS_LOG_2134,2026-03-08,Kathmandu,,,,3.0,78685.9,,Flagship Smartphone,CSV,MahaBouddha Gadget Hub,EMP_106,22.0,Cash,236057.69999999998,2026,3,March,Q1,18-25,Premium,High Check
+POS_LOG_2135,2026-01-13,Biratnagar,,,,7.0,62231.14,,Home Refrigerator,CSV,Main Road Digital Hub,EMP_106,35.0,Cash,435617.98,2026,1,January,Q1,26-35,Premium,High Check
+POS_LOG_2136,2026-04-26,Biratnagar,,,,7.0,167026.77,,OLED Display,CSV,Main Road Digital Hub,EMP_103,20.0,Fonepay,1169187.39,2026,4,April,Q2,18-25,Flagship,
+POS_LOG_2137,2026-04-05,Lalitpur,,,,,16455.77,,Noise Cancelling Headphones,CSV,Jawalakhel Smart Center,EMP_106,73.0,Fonepay,,2026,4,April,Q2,50+,Mid-Range,
+POS_LOG_2138,2026-02-25,Lalitpur,,,,,162791.79,,Mid-Range Phone,CSV,Jawalakhel Smart Center,EMP_108,69.0,Cash,,2026,2,February,Q1,50+,Flagship,
+POS_LOG_2139,2026-01-20,Pokhara,,,,4.0,34449.47,,Home Refrigerator,CSV,Lakeside Tech Zone,EMP_111,29.0,Card,137797.88,2026,1,January,Q1,26-35,Mid-Range,High Check
+POS_LOG_2140,2026-04-12,Bhaktapur,,,,7.0,112628.8,,Mid-Range Phone,CSV,Suryabinayak Mega Tech,EMP_105,70.0,Fonepay,788401.6,2026,4,April,Q2,50+,Flagship,High Check
+POS_LOG_2141,2026-01-09,Bhaktapur,,,,8.0,159756.22,,OLED Display,CSV,Suryabinayak Mega Tech,EMP_102,20.0,Cash,1278049.76,2026,1,January,Q1,18-25,Flagship,
+POS_LOG_2142,2026-01-04,Lalitpur,,,,,81633.25,,Mid-Range Phone,CSV,Patan Electronics Square,EMP_101,52.0,Card,,2026,1,January,Q1,50+,Premium,
+POS_LOG_2143,2026-04-09,Kathmandu,,,,4.0,24511.96,,Flagship Smartphone,CSV,New Road Electronics,EMP_114,74.0,Cash,98047.84,2026,4,April,Q2,50+,Mid-Range,Medium Check
+POS_LOG_2144,2026-04-21,Biratnagar,,,,8.0,21811.12,,Flagship Smartphone,CSV,Main Road Digital Hub,EMP_105,25.0,Cash,174488.96,2026,4,April,Q2,18-25,Mid-Range,High Check
+POS_LOG_2145,2026-02-22,Pokhara,,,,7.0,51070.58,,Flagship Smartphone,CSV,Lakeside Tech Zone,EMP_113,41.0,Card,357494.06,2026,2,February,Q1,36-50,Premium,High Check
+POS_LOG_2146,2026-02-14,Biratnagar,,,,9.0,22916.55,,Microwave Oven,CSV,Main Road Digital Hub,EMP_101,73.0,Cash,206248.94999999998,2026,2,February,Q1,50+,Mid-Range,High Check
+POS_LOG_2147,2026-01-14,Lalitpur,,,,1.0,102480.72,,Mid-Range Phone,CSV,Jawalakhel Smart Center,EMP_112,79.0,Fonepay,102480.72,2026,1,January,Q1,50+,Flagship,High Check
+POS_LOG_2148,2026-03-17,Pokhara,,,,7.0,51199.44,,Microwave Oven,CSV,Lakeside Tech Zone,EMP_114,42.0,Cash,358396.08,2026,3,March,Q1,36-50,Premium,High Check
+POS_LOG_2149,2026-04-20,Biratnagar,,,,7.0,93133.89,,Microwave Oven,CSV,Main Road Digital Hub,EMP_111,36.0,Fonepay,651937.23,2026,4,April,Q2,36-50,Premium,High Check
+POS_LOG_2150,2026-02-19,Lalitpur,,,,2.0,76790.08,,Home Refrigerator,CSV,Patan Electronics Square,EMP_109,62.0,Cash,153580.16,2026,2,February,Q1,50+,Premium,High Check
+POS_LOG_2151,2026-03-11,Biratnagar,,,,3.0,-169610.33,,Home Refrigerator,CSV,Main Road Digital Hub,EMP_105,15.0,Card,-508830.99,2026,3,March,Q1,18-25,Budget,Low Check
+POS_LOG_2152,2026-02-01,Biratnagar,,,,3.0,76793.32,,Ultrabook,CSV,Main Road Digital Hub,EMP_101,50.0,Card,230379.96000000002,2026,2,February,Q1,36-50,Premium,High Check
+POS_LOG_2153,2026-01-20,Pokhara,,,,2.0,61452.17,,Flagship Smartphone,CSV,Lakeside Tech Zone,EMP_104,51.0,Card,122904.34,2026,1,January,Q1,50+,Premium,High Check
+POS_LOG_2154,2026-01-05,Kathmandu,,,,2.0,14702.55,,OLED Display,CSV,Durbar Marg Apple Store,EMP_103,37.0,Fonepay,29405.1,2026,1,January,Q1,36-50,Budget,Low Check
+POS_LOG_2155,2026-01-26,Pokhara,,,,9.0,138110.36,,Home Refrigerator,CSV,Lakeside Tech Zone,EMP_104,39.0,Fonepay,1242993.2399999998,2026,1,January,Q1,36-50,Flagship,
+POS_LOG_2156,2026-01-10,Pokhara,,,,3.0,122810.87,,Noise Cancelling Headphones,CSV,Prithvi Chowk Appliances,EMP_104,62.0,Fonepay,368432.61,2026,1,January,Q1,50+,Flagship,High Check
+POS_LOG_2157,2026-02-11,Kathmandu,,,,5.0,22386.16,,Gaming Laptop,CSV,MahaBouddha Gadget Hub,EMP_111,52.0,Cash,111930.8,2026,2,February,Q1,50+,Mid-Range,High Check
+POS_LOG_2158,2026-03-02,Pokhara,,,,3.0,108940.21,,Microwave Oven,CSV,Prithvi Chowk Appliances,EMP_111,40.0,Fonepay,326820.63,2026,3,March,Q1,36-50,Flagship,High Check
+POS_LOG_2159,2026-02-05,Kathmandu,,,,5.0,86928.49,,Microwave Oven,CSV,New Road Electronics,EMP_110,49.0,Card,434642.45,2026,2,February,Q1,36-50,Premium,High Check
+POS_LOG_2160,2026-04-22,Pokhara,,,,,40223.86,,Bluetooth Speaker,CSV,Prithvi Chowk Appliances,EMP_105,46.0,Fonepay,,2026,4,April,Q2,36-50,Mid-Range,
+POS_LOG_2161,2026-03-07,Pokhara,,,,8.0,100917.21,,Ultrabook,CSV,Lakeside Tech Zone,EMP_102,70.0,Cash,807337.68,2026,3,March,Q1,50+,Flagship,High Check
+POS_LOG_2162,2026-02-21,Lalitpur,,,,5.0,69540.78,,Flagship Smartphone,CSV,Patan Electronics Square,EMP_107,67.0,Cash,347703.9,2026,2,February,Q1,50+,Premium,High Check
+POS_LOG_2163,2026-01-06,Lalitpur,,,,7.0,14795.14,,Mid-Range Phone,CSV,Patan Electronics Square,EMP_105,74.0,Fonepay,103565.98,2026,1,January,Q1,50+,Budget,High Check
+POS_LOG_2164,2026-03-29,Pokhara,,,,7.0,112398.94,,Noise Cancelling Headphones,CSV,Prithvi Chowk Appliances,EMP_108,53.0,Card,786792.5800000001,2026,3,March,Q1,50+,Flagship,High Check
+POS_LOG_2165,2026-01-24,Pokhara,,,,2.0,99243.8,,Ultrabook,CSV,Lakeside Tech Zone,EMP_109,65.0,Cash,198487.6,2026,1,January,Q1,50+,Premium,High Check
+POS_LOG_2166,2026-01-23,Bhaktapur,,,,6.0,52222.31,,Ultrabook,CSV,Suryabinayak Mega Tech,EMP_104,45.0,Cash,313333.86,2026,1,January,Q1,36-50,Premium,High Check
+POS_LOG_2167,2026-02-02,Lalitpur,,,,3.0,154632.77,,Ultrabook,CSV,Patan Electronics Square,EMP_111,21.0,Card,463898.30999999994,2026,2,February,Q1,18-25,Flagship,High Check
+POS_LOG_2168,2026-02-07,Pokhara,,,,7.0,86634.1,,Microwave Oven,CSV,Lakeside Tech Zone,EMP_104,66.0,Cash,606438.7000000001,2026,2,February,Q1,50+,Premium,High Check
+POS_LOG_2169,2026-02-11,Lalitpur,,,,4.0,132516.68,,Home Refrigerator,CSV,Jawalakhel Smart Center,EMP_105,42.0,Fonepay,530066.72,2026,2,February,Q1,36-50,Flagship,High Check
+POS_LOG_2170,2026-03-10,Biratnagar,,,,6.0,48988.89,,4K Smart TV,CSV,Main Road Digital Hub,EMP_113,35.0,Card,293933.33999999997,2026,3,March,Q1,26-35,Mid-Range,High Check
+POS_LOG_2171,2026-01-04,Lalitpur,,,,8.0,145161.47,,Gaming Laptop,CSV,Jawalakhel Smart Center,EMP_106,38.0,Card,1161291.76,2026,1,January,Q1,36-50,Flagship,
+POS_LOG_2172,2026-03-05,Pokhara,,,,9.0,64284.51,,Home Refrigerator,CSV,Prithvi Chowk Appliances,EMP_101,24.0,Cash,578560.59,2026,3,March,Q1,18-25,Premium,High Check
+POS_LOG_2173,2026-04-28,Kathmandu,,,,,152581.12,,Gaming Laptop,CSV,New Road Electronics,EMP_109,67.0,Cash,,2026,4,April,Q2,50+,Flagship,
+POS_LOG_2174,2026-04-15,Bhaktapur,,,,3.0,49028.35,,Home Refrigerator,CSV,Suryabinayak Mega Tech,EMP_110,18.0,Cash,147085.05,2026,4,April,Q2,18-25,Mid-Range,High Check
+POS_LOG_2175,2026-03-18,Lalitpur,,,,,159873.38,,Flagship Smartphone,CSV,Jawalakhel Smart Center,EMP_114,44.0,Fonepay,,2026,3,March,Q1,36-50,Flagship,
+POS_LOG_2176,2026-01-24,Kathmandu,,,,2.0,7124.89,,OLED Display,CSV,Durbar Marg Apple Store,EMP_108,43.0,Cash,14249.78,2026,1,January,Q1,36-50,Budget,Low Check
+POS_LOG_2177,2026-04-26,Biratnagar,,,,8.0,134962.57,,Microwave Oven,CSV,Main Road Digital Hub,EMP_106,68.0,Card,1079700.56,2026,4,April,Q2,50+,Flagship,
+POS_LOG_2178,2026-01-11,Biratnagar,,,,6.0,18951.39,,Home Refrigerator,CSV,Main Road Digital Hub,EMP_103,74.0,Cash,113708.34,2026,1,January,Q1,50+,Mid-Range,High Check
+POS_LOG_2179,2026-02-02,Biratnagar,,,,2.0,142974.63,,4K Smart TV,CSV,Main Road Digital Hub,EMP_112,22.0,Cash,285949.26,2026,2,February,Q1,18-25,Flagship,High Check
+POS_LOG_2180,2026-04-04,Bhaktapur,,,,6.0,119776.98,,Ultrabook,CSV,Suryabinayak Mega Tech,EMP_102,70.0,Cash,718661.88,2026,4,April,Q2,50+,Flagship,High Check
+POS_LOG_2181,2026-03-03,Bhaktapur,,,,4.0,78258.03,,Mid-Range Phone,CSV,Suryabinayak Mega Tech,EMP_102,65.0,Card,313032.12,2026,3,March,Q1,50+,Premium,High Check
+POS_LOG_2182,2026-03-27,Lalitpur,,,,7.0,174559.9,,OLED Display,CSV,Patan Electronics Square,EMP_104,42.0,Fonepay,1221919.3,2026,3,March,Q1,36-50,Flagship,
+POS_LOG_2183,2026-03-10,Kathmandu,,,,7.0,92099.37,,OLED Display,CSV,Durbar Marg Apple Store,EMP_108,71.0,Fonepay,644695.59,2026,3,March,Q1,50+,Premium,High Check
+POS_LOG_2184,2026-01-17,Pokhara,,,,2.0,76498.07,,Noise Cancelling Headphones,CSV,Lakeside Tech Zone,EMP_111,37.0,Card,152996.14,2026,1,January,Q1,36-50,Premium,High Check
+POS_LOG_2185,2026-03-05,Bhaktapur,,,,8.0,123458.22,,Mid-Range Phone,CSV,Suryabinayak Mega Tech,EMP_112,20.0,Card,987665.76,2026,3,March,Q1,18-25,Flagship,High Check
+POS_LOG_2186,2026-01-28,Bhaktapur,,,,2.0,21442.47,,4K Smart TV,CSV,Suryabinayak Mega Tech,EMP_113,52.0,Fonepay,42884.94,2026,1,January,Q1,50+,Mid-Range,Medium Check
+POS_LOG_2187,2026-02-07,Lalitpur,,,,7.0,124411.53,,Gaming Laptop,CSV,Jawalakhel Smart Center,EMP_101,15.0,Cash,870880.71,2026,2,February,Q1,18-25,Flagship,High Check
+POS_LOG_2188,2026-02-23,Biratnagar,,,,,132233.15,,4K Smart TV,CSV,Main Road Digital Hub,EMP_104,32.0,Fonepay,,2026,2,February,Q1,26-35,Flagship,
+POS_LOG_2189,2026-03-01,Pokhara,,,,5.0,34218.11,,Microwave Oven,CSV,Lakeside Tech Zone,EMP_111,31.0,Cash,171090.55,2026,3,March,Q1,26-35,Mid-Range,High Check
+POS_LOG_2190,2026-04-16,Kathmandu,,,,8.0,143960.69,,Gaming Laptop,CSV,New Road Electronics,EMP_106,75.0,Fonepay,1151685.52,2026,4,April,Q2,50+,Flagship,
+POS_LOG_2191,2026-01-22,Pokhara,,,,4.0,52051.59,,Microwave Oven,CSV,Prithvi Chowk Appliances,EMP_114,28.0,Fonepay,208206.36,2026,1,January,Q1,26-35,Premium,High Check
+POS_LOG_2192,2026-02-20,Pokhara,,,,8.0,161703.02,,Microwave Oven,CSV,Lakeside Tech Zone,EMP_114,46.0,Cash,1293624.16,2026,2,February,Q1,36-50,Flagship,
+POS_LOG_2193,2026-04-25,Biratnagar,,,,8.0,43179.14,,OLED Display,CSV,Main Road Digital Hub,EMP_102,16.0,Cash,345433.12,2026,4,April,Q2,18-25,Mid-Range,High Check
+POS_LOG_2194,2026-03-23,Kathmandu,,,,6.0,-114815.53,,Bluetooth Speaker,CSV,New Road Electronics,EMP_112,31.0,Cash,-688893.1799999999,2026,3,March,Q1,26-35,Budget,Low Check
+POS_LOG_2195,2026-02-25,Biratnagar,,,,1.0,157357.39,,Mid-Range Phone,CSV,Main Road Digital Hub,EMP_112,78.0,Fonepay,157357.39,2026,2,February,Q1,50+,Flagship,High Check
+POS_LOG_2196,2026-02-17,Bhaktapur,,,,7.0,40508.81,,OLED Display,CSV,Suryabinayak Mega Tech,EMP_112,54.0,Cash,283561.67,2026,2,February,Q1,50+,Mid-Range,High Check
+POS_LOG_2197,2026-04-15,Biratnagar,,,,5.0,39306.94,,Home Refrigerator,CSV,Main Road Digital Hub,EMP_114,72.0,Fonepay,196534.7,2026,4,April,Q2,50+,Mid-Range,High Check
+POS_LOG_2198,2026-03-25,Lalitpur,,,,5.0,124707.3,,Mid-Range Phone,CSV,Patan Electronics Square,EMP_103,57.0,Cash,623536.5,2026,3,March,Q1,50+,Flagship,High Check
+POS_LOG_2199,2026-01-12,Bhaktapur,,,,9.0,158779.19,,Microwave Oven,CSV,Suryabinayak Mega Tech,EMP_113,18.0,Fonepay,1429012.71,2026,1,January,Q1,18-25,Flagship,
+POS_LOG_2200,2026-01-16,Biratnagar,,,,6.0,150799.53,,Flagship Smartphone,CSV,Main Road Digital Hub,EMP_103,45.0,Cash,904797.1799999999,2026,1,January,Q1,36-50,Flagship,High Check
+POS_LOG_2201,2026-03-12,Biratnagar,,,,8.0,176610.55,,Mid-Range Phone,CSV,Main Road Digital Hub,EMP_111,36.0,Fonepay,1412884.4,2026,3,March,Q1,36-50,Flagship,
+POS_LOG_2202,2026-01-26,Pokhara,,,,6.0,116716.81,,Ultrabook,CSV,Prithvi Chowk Appliances,EMP_109,26.0,Cash,700300.86,2026,1,January,Q1,26-35,Flagship,High Check
+POS_LOG_2203,2026-04-28,Biratnagar,,,,,138126.68,,Bluetooth Speaker,CSV,Main Road Digital Hub,EMP_112,25.0,Khalti,,2026,4,April,Q2,18-25,Flagship,
+POS_LOG_2204,2026-01-01,Biratnagar,,,,4.0,65480.89,,OLED Display,CSV,Main Road Digital Hub,EMP_107,33.0,Fonepay,261923.56,2026,1,January,Q1,26-35,Premium,High Check
+POS_LOG_2205,2026-02-23,Bhaktapur,,,,6.0,87124.97,,Mid-Range Phone,CSV,Suryabinayak Mega Tech,EMP_110,78.0,Cash,522749.82,2026,2,February,Q1,50+,Premium,High Check
+POS_LOG_2206,2026-01-30,Biratnagar,,,,3.0,34048.12,,Ultrabook,CSV,Main Road Digital Hub,EMP_112,32.0,Card,102144.36000000002,2026,1,January,Q1,26-35,Mid-Range,High Check
+POS_LOG_2207,2026-01-21,Biratnagar,,,,3.0,109328.68,,Mid-Range Phone,CSV,Main Road Digital Hub,EMP_111,61.0,Fonepay,327986.04,2026,1,January,Q1,50+,Flagship,High Check
+POS_LOG_2208,2026-04-25,Kathmandu,,,,7.0,155018.17,,Microwave Oven,CSV,MahaBouddha Gadget Hub,EMP_114,66.0,Cash,1085127.1900000002,2026,4,April,Q2,50+,Flagship,
+POS_LOG_2209,2026-02-01,Biratnagar,,,,1.0,73050.66,,4K Smart TV,CSV,Main Road Digital Hub,EMP_113,70.0,Cash,73050.66,2026,2,February,Q1,50+,Premium,Medium Check
+POS_LOG_2210,2026-02-14,Pokhara,,,,2.0,66553.47,,OLED Display,CSV,Lakeside Tech Zone,EMP_105,30.0,Cash,133106.94,2026,2,February,Q1,26-35,Premium,High Check
+POS_LOG_2211,2026-02-11,Pokhara,,,,1.0,59195.31,,Flagship Smartphone,CSV,Prithvi Chowk Appliances,EMP_103,37.0,Fonepay,59195.31,2026,2,February,Q1,36-50,Premium,Medium Check
+POS_LOG_2212,2026-03-30,Pokhara,,,,8.0,127297.75,,Bluetooth Speaker,CSV,Lakeside Tech Zone,EMP_113,64.0,Fonepay,1018382.0,2026,3,March,Q1,50+,Flagship,
+POS_LOG_2213,2026-04-29,Biratnagar,,,,7.0,18276.49,,OLED Display,CSV,Main Road Digital Hub,EMP_104,37.0,Fonepay,127935.43000000001,2026,4,April,Q2,36-50,Mid-Range,High Check
+POS_LOG_2214,2026-02-12,Bhaktapur,,,,5.0,-44109.3,,4K Smart TV,CSV,Suryabinayak Mega Tech,EMP_114,62.0,Fonepay,-220546.5,2026,2,February,Q1,50+,Budget,Low Check
+POS_LOG_2215,2026-04-21,Pokhara,,,,9.0,165990.94,,Home Refrigerator,CSV,Prithvi Chowk Appliances,EMP_105,51.0,Khalti,1493918.46,2026,4,April,Q2,50+,Flagship,
+POS_LOG_2216,2026-04-13,Biratnagar,,,,,13457.21,,4K Smart TV,CSV,Main Road Digital Hub,EMP_114,29.0,Fonepay,,2026,4,April,Q2,26-35,Budget,
+POS_LOG_2217,2026-04-14,Lalitpur,,,,1.0,120061.21,,Mid-Range Phone,CSV,Patan Electronics Square,EMP_112,52.0,Fonepay,120061.21,2026,4,April,Q2,50+,Flagship,High Check
+POS_LOG_2218,2026-02-09,Lalitpur,,,,2.0,123486.14,,OLED Display,CSV,Patan Electronics Square,EMP_112,47.0,Fonepay,246972.28,2026,2,February,Q1,36-50,Flagship,High Check
+POS_LOG_2219,2026-04-20,Pokhara,,,,1.0,79308.53,,Noise Cancelling Headphones,CSV,Prithvi Chowk Appliances,EMP_113,58.0,Khalti,79308.53,2026,4,April,Q2,50+,Premium,Medium Check
+POS_LOG_2220,2026-01-11,Biratnagar,,,,3.0,23467.92,,Microwave Oven,CSV,Main Road Digital Hub,EMP_110,72.0,Fonepay,70403.76,2026,1,January,Q1,50+,Mid-Range,Medium Check
+POS_LOG_2221,2026-01-04,Biratnagar,,,,9.0,101977.3,,4K Smart TV,CSV,Main Road Digital Hub,EMP_109,59.0,Cash,917795.7000000001,2026,1,January,Q1,50+,Flagship,High Check
+POS_LOG_2222,2026-01-15,Kathmandu,,,,6.0,148595.42,,Home Refrigerator,CSV,Durbar Marg Apple Store,EMP_113,16.0,Cash,891572.52,2026,1,January,Q1,18-25,Flagship,High Check
+POS_LOG_2223,2026-03-06,Kathmandu,,,,6.0,81786.06,,Bluetooth Speaker,CSV,Durbar Marg Apple Store,EMP_110,16.0,Fonepay,490716.36,2026,3,March,Q1,18-25,Premium,High Check
+POS_LOG_2224,2026-03-24,Bhaktapur,,,,8.0,69351.52,,Ultrabook,CSV,Suryabinayak Mega Tech,EMP_101,77.0,Fonepay,554812.16,2026,3,March,Q1,50+,Premium,High Check
+POS_LOG_2225,2026-01-20,Kathmandu,,,,7.0,8722.76,,4K Smart TV,CSV,Durbar Marg Apple Store,EMP_102,27.0,Cash,61059.32,2026,1,January,Q1,26-35,Budget,Medium Check
+POS_LOG_2226,2026-02-20,Biratnagar,,,,3.0,129985.47,,Flagship Smartphone,CSV,Main Road Digital Hub,EMP_113,62.0,Card,389956.41000000003,2026,2,February,Q1,50+,Flagship,High Check
+POS_LOG_2227,2026-04-13,Lalitpur,,,,2.0,12077.5,,Bluetooth Speaker,CSV,Patan Electronics Square,EMP_112,69.0,Fonepay,24155.0,2026,4,April,Q2,50+,Budget,Low Check
+POS_LOG_2228,2026-04-21,Kathmandu,,,,5.0,162599.07,,Noise Cancelling Headphones,CSV,New Road Electronics,EMP_108,73.0,Fonepay,812995.3500000001,2026,4,April,Q2,50+,Flagship,High Check
+POS_LOG_2229,2026-03-13,Bhaktapur,,,,2.0,179555.61,,Microwave Oven,CSV,Suryabinayak Mega Tech,EMP_108,76.0,Fonepay,359111.22,2026,3,March,Q1,50+,Flagship,High Check
+POS_LOG_2230,2026-04-20,Bhaktapur,,,,5.0,154155.49,,4K Smart TV,CSV,Suryabinayak Mega Tech,EMP_107,38.0,Cash,770777.45,2026,4,April,Q2,36-50,Flagship,High Check
+POS_LOG_2231,2026-03-28,Pokhara,,,,3.0,81076.13,,Ultrabook,CSV,Lakeside Tech Zone,EMP_112,53.0,Card,243228.39,2026,3,March,Q1,50+,Premium,High Check
+POS_LOG_2232,2026-04-28,Bhaktapur,,,,1.0,8499.91,,Mid-Range Phone,CSV,Suryabinayak Mega Tech,EMP_103,79.0,Khalti,8499.91,2026,4,April,Q2,50+,Budget,Low Check
+POS_LOG_2233,2026-04-29,Pokhara,,,,5.0,81706.08,,Bluetooth Speaker,CSV,Prithvi Chowk Appliances,EMP_107,26.0,Card,408530.4,2026,4,April,Q2,26-35,Premium,High Check
+POS_LOG_2234,2026-02-23,Kathmandu,,,,1.0,136977.77,,Home Refrigerator,CSV,MahaBouddha Gadget Hub,EMP_103,24.0,Fonepay,136977.77,2026,2,February,Q1,18-25,Flagship,High Check
+POS_LOG_2235,2026-01-07,Kathmandu,,,,1.0,124390.38,,Microwave Oven,CSV,MahaBouddha Gadget Hub,EMP_101,58.0,Fonepay,124390.38,2026,1,January,Q1,50+,Flagship,High Check
+POS_LOG_2236,2026-01-12,Bhaktapur,,,,5.0,22478.33,,4K Smart TV,CSV,Suryabinayak Mega Tech,EMP_110,50.0,Fonepay,112391.65000000001,2026,1,January,Q1,36-50,Mid-Range,High Check
+POS_LOG_2237,2026-04-24,Bhaktapur,,,,9.0,163280.27,,Gaming Laptop,CSV,Suryabinayak Mega Tech,EMP_106,68.0,Khalti,1469522.43,2026,4,April,Q2,50+,Flagship,
+POS_LOG_2238,2026-01-08,Pokhara,,,,5.0,67187.65,,Noise Cancelling Headphones,CSV,Lakeside Tech Zone,EMP_109,63.0,Khalti,335938.25,2026,1,January,Q1,50+,Premium,High Check
+POS_LOG_2239,2026-03-28,Pokhara,,,,,57135.96,,4K Smart TV,CSV,Lakeside Tech Zone,EMP_113,58.0,Khalti,,2026,3,March,Q1,50+,Premium,
+POS_LOG_2240,2026-02-01,Lalitpur,,,,2.0,73304.92,,Bluetooth Speaker,CSV,Patan Electronics Square,EMP_101,23.0,Cash,146609.84,2026,2,February,Q1,18-25,Premium,High Check
+POS_LOG_2241,2026-01-28,Biratnagar,,,,1.0,153093.87,,Gaming Laptop,CSV,Main Road Digital Hub,EMP_105,31.0,Card,153093.87,2026,1,January,Q1,26-35,Flagship,High Check
+POS_LOG_2242,2026-01-05,Biratnagar,,,,,177095.37,,OLED Display,CSV,Main Road Digital Hub,EMP_114,36.0,Cash,,2026,1,January,Q1,36-50,Flagship,
+POS_LOG_2243,2026-03-28,Bhaktapur,,,,3.0,11234.04,,4K Smart TV,CSV,Suryabinayak Mega Tech,EMP_112,79.0,Cash,33702.12,2026,3,March,Q1,50+,Budget,Medium Check
+POS_LOG_2244,2026-03-23,Lalitpur,,,,1.0,89112.82,,Flagship Smartphone,CSV,Jawalakhel Smart Center,EMP_106,63.0,Cash,89112.82,2026,3,March,Q1,50+,Premium,Medium Check
+POS_LOG_2245,2026-04-04,Lalitpur,,,,4.0,128061.84,,4K Smart TV,CSV,Jawalakhel Smart Center,EMP_105,17.0,Card,512247.36,2026,4,April,Q2,18-25,Flagship,High Check
+POS_LOG_2246,2026-01-02,Pokhara,,,,9.0,116575.04,,Home Refrigerator,CSV,Prithvi Chowk Appliances,EMP_114,44.0,Cash,1049175.3599999999,2026,1,January,Q1,36-50,Flagship,
+POS_LOG_2247,2026-01-19,Kathmandu,,,,7.0,173378.33,,Home Refrigerator,CSV,MahaBouddha Gadget Hub,EMP_101,38.0,Card,1213648.3099999998,2026,1,January,Q1,36-50,Flagship,
+POS_LOG_2248,2026-03-28,Biratnagar,,,,1.0,122501.42,,Bluetooth Speaker,CSV,Main Road Digital Hub,EMP_112,71.0,Cash,122501.42,2026,3,March,Q1,50+,Flagship,High Check
+POS_LOG_2249,2026-01-09,Pokhara,,,,8.0,142671.69,,Bluetooth Speaker,CSV,Lakeside Tech Zone,EMP_108,74.0,Fonepay,1141373.52,2026,1,January,Q1,50+,Flagship,
